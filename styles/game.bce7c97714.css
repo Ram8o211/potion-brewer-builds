@@ -2444,6 +2444,8 @@ canvas.tank-canvas { display: block; width: 100%; height: auto; aspect-ratio: 19
   :root.layout-compact .sc-dock .golem-room .tank-tools .btn img.ico { display: none; }
   :root.layout-compact .sc-dock .golem-dose .gd-seg .btn { min-height: 32px; }
 }
+/* (kept off screen: each trial's report says what it showed; the garden only says what is missing) */
+.estimate-card[hidden], .garden-hint[hidden] { display: none; }
 
 /* Optional Astra skin. Keep the same boxes, gestures and hit areas as Standard.
    The font is Pixelify Sans, distributed under the OFL in assets/fonts. */

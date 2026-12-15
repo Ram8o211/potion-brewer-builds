@@ -1,7 +1,7 @@
 {
   "name": "alchemists-shop",
   "version": "3.0.0",
-  "build": "3.0.0-2360294e9c",
+  "build": "3.0.0-87ad006864",
   "modules": 296,
   "workerModules": 39,
   "files": 12

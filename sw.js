@@ -1,7 +1,7 @@
 // Service worker: cache-first offline support. The build script replaces
 // the asset list and version; in development it simply caches as it goes.
-const VERSION = '3.0.0-2360294e9c';
-const ASSETS = ["./","app.af49abf8ec.js","assets/fonts/alchemist-pixel.ttf","assets/fonts/hearth-text.ttf","assets/fonts/pixelify-LICENSE","assets/fonts/pixelify-sans.woff2","assets/icons/icon.svg","index.html","manifest.webmanifest","scene-worker.becbf9a7cc.js","styles/game.192ebc7a85.css"];
+const VERSION = '3.0.0-87ad006864';
+const ASSETS = ["./","app.acd2c13e14.js","assets/fonts/alchemist-pixel.ttf","assets/fonts/hearth-text.ttf","assets/fonts/pixelify-LICENSE","assets/fonts/pixelify-sans.woff2","assets/icons/icon.svg","index.html","manifest.webmanifest","scene-worker.becbf9a7cc.js","styles/game.bce7c97714.css"];
 // The origin may be shared — <owner>.github.io hosts every Pages site of an
 // account, and a branch deploy exposes this game both at the root and at
 // /dist/ — so cache names carry this worker's scope, and each worker only

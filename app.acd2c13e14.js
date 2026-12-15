@@ -26547,9 +26547,8 @@ function fillColumns(dock) {
 const bounds = dock.getBoundingClientRect();
 const width = dock.scrollWidth;
 const grow = [
-'.cs-right', '.cs-action-surface', '.coach-board', '.shop-status', '.region-tabs',
-'.region-info', '.wilds-sky', '.wilds-foot', '.compact-row:not(:has(> .seeds))', '.garden-bar', '.seed-bar',
-'.card', '.cellar-detail', '.cellar-pager', '.trial-report', '.item.recipe',
+'.cs-right', '.cs-action-surface', '.coach-board', '.shop-status',
+'.compact-row:not(:has(> .seeds))', '.seed-bar', '.cellar-pager', '.item.recipe',
 ].join(',');
 const columns = new Map();
 function measure(parent) {
@@ -62243,17 +62242,13 @@ h('span', { class: 'small muted', text: 'From' }),
 btn(`Cauldron · ${Math.round(lab.tapAvailable())} ml`, () => { lab.trialSource = 'cauldron'; this.refreshBar(); }, { cls: 'small' + (src === 'cauldron' ? ' active' : ''), act: 'golem-src-cauldron' }),
 st.vial ? btn(`Vial · ${Math.round(st.vial.ml)} ml`, () => { lab.trialSource = 'vial'; this.refreshBar(); }, { cls: 'small' + (src === 'vial' ? ' active' : ''), act: 'golem-src-vial' }) : null,
 ...DOSES.map((ml) => btn(`${ml} ml`, () => { lab.trialDose = ml; this.refreshBar(); }, { cls: 'small' + (lab.trialDose === ml ? ' active' : ''), act: 'golem-dose-' + ml }))) : null;
-const hint = this.tool === 'dig' ? 'Drag over the ground to dig: fresh soil goes into the sack. Dug or soaked topsoil grows nothing.'
-: this.tool === 'dose' ? 'Tap a golem to give it the dose. What spills soaks the soil.'
-: n ? 'Golems rise from fresh soil here, slowly.' : 'No golem here now: one rises from fresh soil now and then.';
 clear(this.bar).append(
 h('div', { class: 'row wrap' },
 tool('dig', 'Dig soil', 'trowel', 'The spade: dig soil for the trials rooms'),
 tool('dose', 'Dose a golem', 'dropper', 'The dropper: test the brew on a wild golem'),
 h('span', { class: 'fx-chip', 'data-role': 'golem-count', title: 'Golems standing here' }, icon('gem', 'sm'), ` ${n} golem${n === 1 ? '' : 's'}`),
 h('span', { class: 'fx-chip', 'data-role': 'soil-sack', title: `Fresh ${b ? b.name : ''} soil in your sack` }, icon('satchel', 'sm'), ` ${soilOf(this.gw, region)}/${BAG_MAX}`)),
-...(dose ? [dose] : []),
-h('div', { class: 'small muted', text: hint }));
+...(dose ? [dose] : []));
 }
 cursor() {
 const cv = this.view.canvas;
@@ -62363,7 +62358,7 @@ const { Warren, warrenSpots, BLOOD, WILD_HP, WILD_SCALE, BLEED_OUT } = __m125;
 const { drawRabbit, rabbitSpriteKey, animLength, RABBIT_W, RABBIT_H } = __m251;
 const { defaultSnap, penHasRoom, PEN_MAX } = __m68;
 const { speciesDef, nativeEffect } = __m70;
-const { WildGolemLayer, golemDesc } = __m255;
+const { WildGolemLayer } = __m255;
 const PLANT_SLOP = 10;
 const SHADOW = { forest: 'rgba(8,16,10,0.32)', netherwood: 'rgba(6,4,16,0.4)', meadow: 'rgba(24,30,10,0.26)', river: 'rgba(4,14,16,0.34)', quarry: 'rgba(26,18,10,0.3)', moonfen: 'rgba(2,6,18,0.42)', crags: 'rgba(30,6,4,0.4)', skyshard: 'rgba(20,40,70,0.26)', morphgrove: 'rgba(30,8,30,0.34)', veilhollow: 'rgba(10,10,20,0.38)', ghostglass: 'rgba(2,10,24,0.42)', chronoglass: 'rgba(40,20,10,0.32)', steppe: 'rgba(16,30,36,0.26)', springs: 'rgba(30,30,8,0.3)', barrows: 'rgba(10,4,16,0.4)' };
 function litSprite(d, light) {
@@ -62608,16 +62603,13 @@ h('span', { class: 'fx-chip', title: 'Specimens left in this generation' }, icon
 ...(() => { const cs = st.runeCaches(this.region); const n = cs.filter((c) => !c.dug).length; return cs.length ? [h('span', { class: 'fx-chip rune-chip', 'data-runes-left': String(n), title: n ? `Old temperature runes lie deep in the stone here: look for the faint seams of light and tap the stone a few times${st.canDigRunes ? '' : ' (you need the Miner’s Pickaxe)'}` : 'Every buried rune of this generation has been dug up: regenerating the biome buries new ones' }, icon('rune', 'sm'), ` ${n}/${cs.length} buried`)] : []; })(),
 lab.sandbox ? null : h('span', { class: 'fx-chip coins', title: coins.nextIn ? `Next coin in ${formatWait(coins.nextIn)}` : 'Your purse is full' }, icon('coin', 'sm'), ` ${coins.coins}/${coins.max}`),
 regen));
-const description = h('span', { class: 'region-desc', text: this.golems ? golemDesc(region.desc) : region.desc });
-this.regionSummary.prepend(description);
 const list = clear(this.list);
 const now = Date.now();
 const weather = weatherOn(st.seed, st.day), part = dayPart(st);
 clear(this.sky).append(...[
 h('div', { class: 'row wrap sky-row' },
 icon(part === 'night' ? 'moon' : part === 'dusk' ? 'wisp' : 'sun', 'sm'), h('b', { text: lab.sandbox ? 'Any hour' : DAY_PART_NAME[part], 'data-part': part, title: lab.sandbox ? null : DAY_PART_HINT[part] }),
-h('span', { class: 'spacer' }), icon(weather.icon, 'sm'), h('b', { text: lab.sandbox ? '' : weather.name, title: weather.desc })),
-!lab.sandbox && !st.workshop ? h('div', { class: 'small muted wild-howto' }, icon('leaf', 'sm'), ' Tap to gather.') : null].filter(Boolean));
+h('span', { class: 'spacer' }), icon(weather.icon, 'sm'), h('b', { text: lab.sandbox ? '' : weather.name, title: weather.desc }))]);
 this.mode = 'harvest';
 this.rows = {};
 for (const d of this.deposits()) {
@@ -66975,7 +66967,7 @@ return d < SIM.ML_PER_PARTICLE ? this.lab.trialDose : Math.floor(d / SIM.ML_PER_
 build() {
 const lab = this.lab, st = lab.state;
 const el = clear(this.el);
-this.expect = h('div', { class: 'card parch estimate-card', 'data-role': 'estimate' });
+this.expect = h('div', { class: 'card parch estimate-card', 'data-role': 'estimate', hidden: '' });
 this.status = h('div', { class: 'trials-status small' });
 this.dropper = h('div', { class: 'dropper', role: 'button', tabindex: '0', 'aria-label': 'Dropper: drag onto a rabbit to give it the dose' }, icon('dropper', 'lg'), h('span', { class: 'small', text: 'Drag' }));
 this.bindDropper();
@@ -67518,7 +67510,6 @@ this.biome = '';
 this.tool = 'pour';
 this.how = /** @type {'tap'|'rain'} */ ('tap');
 this.rain = null;
-this.doseHint = h('p', { class: 'small muted gd-say' });
 this.doseCard = h('div', { class: 'golem-dose card', 'data-role': 'golem-dose' });
 this.sackLbl = h('span');
 this.grounds = new Map();
@@ -67589,7 +67580,6 @@ tool('scoop', 'Scoop', 'trowel', 'Drag to scoop soil out: fresh soil goes back i
 tool('dose', 'Dose', 'dropper', 'Test the brew on the golems'),
 btn('Empty', () => this.empty(), { cls: 'small danger', icon: 'trash', act: 'tank-empty', title: 'Throw out the spoiled soil and the golems; fresh soil goes back into the sack' })),
 this.tool === 'dose' ? this.doseCard : null),
-this.tool === 'dose' ? this.doseHint : null,
 h('div', { class: 'tank-frame' }, this.canvas),
 this.status,
 this.roster);
@@ -67617,9 +67607,6 @@ seg(this.how === 'rain' ? 'Brush' : 'Dose',
 seg('Give',
 opt('Tap a golem', this.how === 'tap', () => { this.how = 'tap'; redo(); }, 'dose-tap', 'Tap a golem: it drinks the whole dose', 'dropper'),
 opt('Pour freely', this.how === 'rain', () => { this.how = 'rain'; redo(); }, 'dose-rain', 'Drag over the terrarium: the potion falls where your finger goes', 'pour')));
-this.doseHint.textContent = this.how === 'rain'
-? `Drag over the terrarium: the potion falls where your finger goes, ${brushWidth(ml)} grains wide, ${ml} ml at a time. Each golem it falls on is tested with what it caught; the rest soaks the soil.`
-: `Tap a golem: it drinks all ${ml} ml.`;
 }
 buy() {
 const r = buyTank(this.st, this.biome);
@@ -68800,8 +68787,7 @@ const b = sel ? st.bottles.find((x) => x.id === sel) : null;
 if (!b) {
 const id = this.inst, e = /** @type {any} */ (equipmentById(id));
 host.append(h('div', { class: 'card parch', 'data-instrument': id }, h('div', { class: 'row' }, icon(e?.icon || 'shelf2'), h('b', { text: e?.name || id }),
-h('span', { class: 'spacer' }), st.has(id) ? h('span', { class: 'small muted', text: this.pageLine(id) }) : h('span', { class: 'small muted', text: `Not yours yet · ${coins(e?.price || 0)} coins in the Shop` })),
-h('div', { class: 'small', text: st.has(id) ? INSTRUMENTS[id].hint : e?.desc || '' })));
+h('span', { class: 'spacer' }), st.has(id) ? h('span', { class: 'small muted', text: this.pageLine(id) }) : h('span', { class: 'small muted', text: `Not yours yet · ${coins(e?.price || 0)} coins in the Shop` }))));
 return;
 }
 const head = h('div', { class: 'row' }, icon(b.aging ? 'shelf2' : b.stabilizing ? 'awaken' : 'bottle'), h('b', { text: b.aging?.name || b.label?.name || 'An unlabelled bottle' }), h('span', { class: 'spacer' }),
@@ -69277,14 +69263,10 @@ this.say();
 say() {
 if (!this.sayEl) return;
 const b = BIOME_BY_ID[this.biome], st = this.st;
-const text = {
-soil: soilOf(this.gw, this.biome) ? `Hold over the beds: ${b.name} soil streams from your finger.` : `No ${b.name} soil in the sack: dig some in its Wilds.`,
-seeds: this.seed ? `Hold over the soil: ${this.seedName(this.seed).toLowerCase()}s take root where they come to rest, and grow once the soil is soaked.` : `No ${b.name} seeds: they drop from its Wilds’ harvests.`,
-water: 'Hold over the soil: soaked soil turns dark, and seeds grow only there.',
-scoop: 'Drag to scoop soil back into the sack. Tap a plant to pull it up: its seed comes back.',
-pick: 'Swipe over a ripe plant or tap it: its ingredient falls. Tap what fell to gather it.',
-}[this.tool];
-this.sayEl.textContent = st.workshop && this.tool !== 'seeds' ? '' : text;
+const text = this.tool === 'soil' && !soilOf(this.gw, this.biome) ? `No ${b.name} soil in the sack: dig some in its Wilds.`
+: this.tool === 'seeds' && !this.seed ? `No ${b.name} seeds: they drop from its Wilds’ harvests.` : '';
+this.sayEl.textContent = text;
+this.sayEl.hidden = !text;
 }
 refreshLive() {
 if (!this.status) return;
