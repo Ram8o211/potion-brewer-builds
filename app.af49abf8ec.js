@@ -37277,7 +37277,6 @@ const CATALOG = {
 "nothing yet": "ancora niente",
 "outdated — retest": "superato — riprova",
 "read on a second rabbit": "letto su un secondo coniglio",
-"read on a second golem": "letto su un secondo golem",
 "saved before procedures were kept": "salvata prima che i procedimenti venissero conservati",
 "tested again": "provato di nuovo",
 "that step": "quel passaggio",
@@ -38353,7 +38352,7 @@ const CATALOG = {
 "Your rank is not bought: it follows the best reputation your shop has ever reached (Shop → Guild), and is never lost. Each rank opens what is listed under it — the Garden, new tools to buy, richer and harder orders — and customers of a higher rank pay more and expect more. The lands and the cities open the same way, at a reputation each (a locked tab or city says which).": "Il grado non si compra: segue la migliore reputazione che la tua bottega abbia mai raggiunto (Bottega → Gilda) e non si perde mai. Ogni grado apre ciò che è elencato sotto di esso — l'Orto, nuovi attrezzi da comprare, ordini più ricchi e più difficili — e i clienti di grado più alto pagano di più e si aspettano di più. Le terre e le città si aprono allo stesso modo, ognuna a una certa reputazione (una scheda o una città bloccata dice quale).",
 "Where to sell: look at the Prices board for the effect that stands high, then take it to the city that buys it — each row says where.": "Dove vendere: guarda nel listino l'effetto che sta in alto, poi portalo alla città che lo compra: ogni riga dice dove.",
 "In another city its producers sell you whatever they grow — even goods of biomes you have not opened — and its merchants buy your labelled bottles (Sell). The realm has one market and one price per effect, but each effect is bought by one city only, the one whose people ask for it: the merchants of any other city pay nothing for it. Carry each potion to the city that buys it. They pay the realm’s value for the strongest effect on the label, part of it for the other good ones, less for a harmful trace. Each city’s merchants buy so much of each effect a day at the full value; the rest goes for less than half, until their purses are filled again at dawn. A tested label is believed more. A bottle weaker than its label, or one that harms unannounced, costs your name.": "In un'altra città i suoi produttori ti vendono ciò che coltivano — anche prodotti di biomi che non hai aperto — e i suoi mercanti comprano le tue bottiglie etichettate (Vendi). Il regno ha un solo mercato e un solo prezzo per effetto, ma ogni effetto lo compra una sola città, quella i cui abitanti lo chiedono: i mercanti di ogni altra città non pagano nulla. Porta ogni pozione alla città che la compra. Pagano il valore del regno per l'effetto più forte sull'etichetta, una parte per gli altri buoni, meno per una traccia dannosa. I mercanti di ogni città comprano una certa quantità di ogni effetto al giorno al pieno valore; il resto va per meno della metà, finché le loro borse non si riempiono di nuovo all'alba. Un'etichetta provata è più creduta. Una bottiglia più debole della sua etichetta, o una che nuoce senza avvisare, costa il tuo nome.",
-"Tap a city in the Market to look at its trade from anywhere. To trade there you must be there, and the coach is taken only from your counter: tap a city on the coach board under the window. It costs a fare and hours of your day (the ride home is paid for), and leaves only while your door is closed and nobody waits at the counter. While you are away your counter is a stall on that city’s own square: open the door and its people come to it, and they ask only for their own city’s effects (Brindlemoor vitality, love and strength; Saltmere swiftness, frost and toxicity; Ironhold fire, acidity and death; Fenwick Hollow arcana, levitation and transformation; Aurelion invisibility, phasing and time). At night the coach always brings you home.": "Tocca una città nel Mercato per guardarla da qualsiasi luogo. Per commerciarci devi esserci, e la carrozza si prende solo dal tuo bancone: tocca una città nella tabella della carrozza sotto la finestra. Costa una tariffa e ore della tua giornata (il ritorno è pagato), e parte solo mentre la tua porta è chiusa e nessuno aspetta al banco. Finché sei via il tuo bancone è una bancarella sulla piazza di quella città: apri la porta e la sua gente viene da te, e chiede solo gli effetti della propria città (Brindlemoor vitalità, amore e forza; Saltmere rapidità, gelo e tossicità; Ironhold fuoco, acidità e morte; Fenwick Hollow arcana, levitazione e trasformazione; Aurelion invisibilità, sfasamento e tempo). Di notte la carrozza ti riporta sempre a casa.",
+"Tap a city in the Market to look at its trade from anywhere. To trade there you must be there, and the coach is taken only from your counter: tap a city on the coach board under the window. It costs a fare and hours of your day (the ride home is paid for), and leaves only while your door is closed and nobody waits at the counter. While you are away your counter is a stall on that city’s own square: open the door and its people come to it, and they ask only for their own city’s effects (Brindlemoor vitality, love and frost; Saltmere swiftness, strength and toxicity; Ironhold fire, acidity and death; Fenwick Hollow arcana, levitation and transformation; Aurelion invisibility, phasing and time). At night the coach always brings you home.": "Tocca una città nel Mercato per guardarla da qualsiasi luogo. Per commerciarci devi esserci, e la carrozza si prende solo dal tuo bancone: tocca una città nella tabella della carrozza sotto la finestra. Costa una tariffa e ore della tua giornata (il ritorno è pagato), e parte solo mentre la tua porta è chiusa e nessuno aspetta al banco. Finché sei via il tuo bancone è una bancarella sulla piazza di quella città: apri la porta e la sua gente viene da te, e chiede solo gli effetti della propria città (Brindlemoor vitalità, amore e gelo; Saltmere rapidità, forza e tossicità; Ironhold fuoco, acidità e morte; Fenwick Hollow arcana, levitazione e trasformazione; Aurelion invisibilità, sfasamento e tempo). Di notte la carrozza ti riporta sempre a casa.",
 "Your town is one market among five. Saltmere, Ironhold, Fenwick Hollow and Aurelion each have their own people, their own producers and their own alchemists. A city’s guild opens its market to you by itself, for good, once your reputation has reached what its wilds ask for: Saltmere at 35, Ironhold at 150, Fenwick Hollow at 290 and Aurelion at 650.": "La tua città è un mercato fra cinque. Saltmere, Ironhold, Fenwick Hollow e Aurelion hanno ciascuna la propria gente, i propri produttori e i propri alchimisti. La gilda di una città ti apre il mercato da sola, per sempre, appena la tua reputazione raggiunge ciò che chiedono le sue terre selvagge: Saltmere a 35, Ironhold a 150, Fenwick Hollow a 290 e Aurelion a 650.",
 "sells in a city not yet open": "si vende in una città non ancora aperta",
 "bought here": "comprato qui",
@@ -38764,7 +38763,7 @@ const CATALOG = {
 "Catch an animal in the Wilds.": "Cattura un animale nelle Selve.",
 "Only animals are tested now.": "Ora si provano solo animali.",
 "You keep no shop here.": "Non hai una bottega qui.",
-"A label earns accuracy stars as repeated trials narrow its ± margin. It is only as accurate as its least accurate measured effect: every effect on it must reach a star’s margin for the label to earn that star. An animal reads steadily only the effect of the wilds it was caught in (a kit, its mother’s): for every other effect it is foreign, and foreign animals never get under ±2: one star at most. Stars by margin: under ±2.5 one, under ±2 two, under ±1 three, under ±0.1 four. Animals from the effect’s own wilds reach two stars in a few trials, three only after very many. Four stars need a potion calmed for days in the Magic Stabilizer, then tested like any other.": "Un'etichetta guadagna stelle di precisione man mano che le prove ripetute restringono il suo margine ±. È precisa solo quanto il suo effetto misurato meno preciso: ogni effetto riportato deve raggiungere il margine di una stella perché l'etichetta la ottenga. Un animale legge in modo stabile solo l'effetto delle Selve in cui è stato catturato (un cucciolo, quello della madre): per ogni altro effetto è estraneo, e gli animali estranei non scendono mai sotto ±2: al massimo una stella. Stelle per margine: sotto ±2,5 una, sotto ±2 due, sotto ±1 tre, sotto ±0,1 quattro. Gli animali delle Selve dell'effetto arrivano a due stelle in poche prove, a tre solo dopo moltissime. Quattro stelle richiedono una pozione calmata per giorni nello Stabilizzatore Magico, poi provata come ogni altra.",
+"A label earns accuracy stars as repeated trials narrow its ± margin. It is only as accurate as its least accurate measured effect: every effect on it must reach a star’s margin for the label to earn that star. An animal reads steadily only the effect of the wilds it was caught in (a kit, its mother’s): for every other effect it is foreign, and foreign animals never get below ±1: one star at most. Animals from the effect’s own wilds reach two stars in a few trials, three only after very many. Four stars need a potion calmed for days in the Magic Stabilizer, then tested like any other.": "Un'etichetta guadagna stelle di precisione man mano che le prove ripetute restringono il suo margine ±. È precisa solo quanto il suo effetto misurato meno preciso: ogni effetto riportato deve raggiungere il margine di una stella perché l'etichetta la ottenga. Un animale legge in modo stabile solo l'effetto delle Selve in cui è stato catturato (un cucciolo, quello della madre): per ogni altro effetto è estraneo, e gli animali estranei non scendono mai sotto ±1: al massimo una stella. Gli animali delle Selve dell'effetto arrivano a due stelle in poche prove, a tre solo dopo moltissime. Quattro stelle richiedono una pozione calmata per giorni nello Stabilizzatore Magico, poi provata come ogni altra.",
 "Coins are what moves the shop on. Customers pay them; they buy each shop’s equipment (Shop → Equipment), herbs (Shop → Market) and garden plots.": "Le monete fanno andare avanti la bottega. I clienti le pagano; comprano l'attrezzatura di ogni bottega (Bottega → Attrezzatura), erbe (Bottega → Mercato) e aiuole.",
 "Each city keeps its own reputation and rank: a new city starts from nothing. A city’s rank opens its Garden, its lands and richer orders, and is never lost there.": "Ogni città ha la propria reputazione e il proprio grado: una nuova città parte da zero. Il grado di una città apre il suo Orto, le sue terre e ordini più ricchi, e lì non si perde mai.",
 "Effects pile up in an animal and fade slowly. Past its hidden limit an effect runs out of control and can kill it. A purging draught washes everything out. Animals are caught in the Wilds (three quick taps), can be put down, and breed by themselves; remains can be recovered once as an ingredient.": "Gli effetti si accumulano in un animale e svaniscono lentamente. Oltre il suo limite nascosto un effetto va fuori controllo e può ucciderlo. Una pozione purgante elimina tutto. Gli animali si catturano nelle Selve (tre tocchi rapidi), si possono sopprimere e si riproducono da soli; i resti si recuperano una volta come ingrediente.",
@@ -38895,6 +38894,16 @@ const CATALOG = {
 "Strong orders (“strong and compact”); taming a brew whose side effects grow with it.": "Ordini forti («forte e compatto»); domare un infuso i cui effetti collaterali crescono con lui.",
 "No other effect read in this batch: purity ×1.00 in the price.": "Nessun altro effetto letto in questo lotto: purezza ×1,00 nel prezzo.",
 "pure": "pura",
+"Updates": "Aggiornamenti",
+"Check for updates": "Cerca aggiornamenti",
+"Checking for updates…": "Controllo aggiornamenti…",
+"Up to date.": "Tutto aggiornato.",
+"Downloading the new version…": "Scarico la nuova versione…",
+"A new version is ready.": "È pronta una nuova versione.",
+"Reload": "Ricarica",
+"The app checks GitHub every time it opens.": "L’app controlla GitHub a ogni apertura.",
+"Updates are fetched when the game is reloaded.": "Gli aggiornamenti si scaricano quando il gioco viene ricaricato.",
+"Couldn’t check for updates: are you online?": "Impossibile cercare aggiornamenti: sei online?",
 "Dew": "Rugiada",
 "Spring Water": "Acqua di Fonte",
 "Rainwater": "Acqua Piovana",
@@ -44178,19 +44187,42 @@ if (rng.chance(0.5)) P(hx - 1, 8, 2, 10, hc);
 }
 return { drawPortrait };
 })();
+// src/ui/updates.js
+const __m190 = (() => {
+const inApp = () => typeof window !== 'undefined' && !!/** @type {any} */ (window).AlchemistApp;
+async function checkForUpdates(say) {
+const app = /** @type {any} */ (window).AlchemistApp;
+if (app) { say('Checking for updates…'); app.checkForUpdates(); return; }
+if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) { say('Updates are fetched when the game is reloaded.'); return; }
+say('Checking for updates…');
+try {
+const reg = await navigator.serviceWorker.getRegistration();
+if (!reg) { say('Updates are fetched when the game is reloaded.'); return; }
+await reg.update();
+const next = reg.installing || reg.waiting;
+if (!next) { say('Up to date.'); return; }
+say('Downloading the new version…');
+if (next.state !== 'activated') await new Promise((done) => next.addEventListener('statechange', () => { if (next.state === 'activated' || next.state === 'redundant') done(undefined); }));
+say('A new version is ready.', true);
+} catch {
+say('Couldn’t check for updates: are you online?');
+}
+}
+return { inApp, checkForUpdates };
+})();
 // src/rendering/animal-sprites.js
-const __m191 = (() => {
+const __m192 = (() => {
 const { ANIMAL_SPRITES: SPRITES } = __m73;
 const ANIMAL_SPRITES = SPRITES;
 return { ANIMAL_SPRITES };
 })();
 // src/ui/rarity-ui.js
-const __m190 = (() => {
+const __m191 = (() => {
 const { h } = __m79;
 const { icon } = __m80;
 const { RARITY } = __m29;
 const { EFFECT_BY_KEY } = __m11;
-const { ANIMAL_SPRITES } = __m191;
+const { ANIMAL_SPRITES } = __m192;
 const CREATURE_NAMES = Object.fromEntries(Object.entries(ANIMAL_SPRITES).map(([k, v]) => [k, v.name]));
 const rarityOf = (m) => (m && m.wild && m.wild.rarity ? RARITY[/** @type {'common'} */ (m.wild.rarity)] : null);
 function rarityTag(m, o = {}) {
@@ -44208,7 +44240,7 @@ return fx.map(([k, v]) => h('span', { class: 'fx-chip', title: EFFECT_BY_KEY[k].
 return { CREATURE_NAMES, rarityOf, rarityTag, effectChips };
 })();
 // src/ui/ingredient-art.js
-const __m193 = (() => {
+const __m194 = (() => {
 const { h } = __m79;
 const { drawJar } = __m146;
 const { ingredientSprite, ingredientIconUrl } = __m173;
@@ -44243,7 +44275,7 @@ return /** @type {HTMLImageElement} */ (h('img', { class: cls, src: url, alt: ''
 return { jarCanvas, effectStripe, ingredientPicture };
 })();
 // src/art/cities.js
-const __m194 = (() => {
+const __m195 = (() => {
 const { art, P, INK, rnd } = __m56;
 const { piazza, stand } = __m165;
 const { oak, hide, parch, brass, leaf, sky, slate, rose, fire, ink, haze, violet, teal, moss, iron, arcane, skin } = P;
@@ -44404,7 +44436,7 @@ return cv;
 return { CITY_W, citySprite, cityBanner, CITY_H };
 })();
 // src/ui/market.js
-const __m192 = (() => {
+const __m193 = (() => {
 const { effectReading } = __m142;
 const { rivalKeeper } = __m92;
 const { h, btn, modal, toast, coins, clear, reveal } = __m79;
@@ -44415,8 +44447,8 @@ const { effectBoard, offers, potionsIn, sellsIn, SIZES, CONTRACT_DISCOUNT } = __
 const { LEVELS, LEVEL_WORDS } = __m131;
 const { CITIES, HOME, cityDef } = __m65;
 const { capabilities, equipmentById, RANKS, rankIndex } = __m66;
-const { ingredientPicture, effectStripe } = __m193;
-const { cityBanner } = __m194;
+const { ingredientPicture, effectStripe } = __m194;
+const { cityBanner } = __m195;
 const { standings, rivalById, rivalOpen, rivalStates, discountOf, MAX_LINE } = __m93;
 const { hourAt } = __m102;
 function offerEffects(material, workshop) {
@@ -44832,7 +44864,7 @@ body.appendChild(list);
 return { mountMarket, renderContracts };
 })();
 // src/ui/business.js
-const __m195 = (() => {
+const __m196 = (() => {
 const { potionName } = __m104;
 const { confirmDialog, h, btn, toast, coins, clear } = __m79;
 const { LOT_ML, cargoName } = __m136;
@@ -45152,17 +45184,18 @@ const { describeColor, rgbToHex } = __m5;
 const { SIM } = __m61;
 const { exportSave, parseImport, saveGame, KEYS } = __m137;
 const { audio } = __m82;
+const { checkForUpdates, inApp } = __m190;
 const { isMagical } = __m21;
 const { causeWord } = __m68;
-const { rarityTag } = __m190;
+const { rarityTag } = __m191;
 const { BIOMES, BIOME_BY_ID } = __m30;
 const { seedChance } = __m29;
 const { classWords, groupExtracts, groupLine } = __m19;
 const { RUNE_PRICE } = __m130;
-const { mountMarket, renderContracts } = __m192;
-const { renderBusiness, sectionTabs } = __m195;
+const { mountMarket, renderContracts } = __m193;
+const { renderBusiness, sectionTabs } = __m196;
 const { formulaNeeds, TRANSDUCE_FEE } = __m134;
-const { jarCanvas } = __m193;
+const { jarCanvas } = __m194;
 const CAT_LABEL = { heat: 'Fire', cold: 'Cooling', vessel: 'Cauldrons', tool: 'Tools', instrument: 'Instruments', trials: 'Trials room', gathering: 'Foraging', storage: 'Potion storage', guild: 'Guild' };
 const CAT_ICON = { heat: 'flame', cold: 'snow', vessel: 'cauldron', tool: 'pestle', instrument: 'lens', trials: 'dropper', gathering: 'sickle', storage: 'bottle', guild: 'crown' };
 function fxChips(fx, min = 1, workshop = false) {
@@ -46100,6 +46133,18 @@ btn('Export save', () => { lab.save(); exportSave(lab.state); }, { icon: 'scroll
 btn('Import save', () => fileIn.click(), { icon: 'plus', act: 'import' }),
 fileIn,
 )) : h('div', { class: 'card parch' }, h('h3', { text: 'Saves' }), h('div', { class: 'row', style: { flexWrap: 'wrap' } }, btn('Import save', () => fileIn.click(), { icon: 'plus', act: 'import' }), fileIn));
+const updatesSection = () => {
+const status = h('div', { class: 'small muted', role: 'status', 'aria-live': 'polite', text: inApp() ? 'The app checks GitHub every time it opens.' : '' });
+const check = btn('Check for updates', () => {
+check.disabled = true;
+checkForUpdates((text, reload) => {
+status.replaceChildren(text, ...(reload ? [' ', btn('Reload', () => location.reload(), { cls: 'small gold', act: 'updates-reload' })] : []));
+if (text !== 'Checking for updates…' && text !== 'Downloading the new version…') check.disabled = false;
+});
+if (inApp()) setTimeout(() => { check.disabled = false; }, 4000);
+}, { icon: 'gear', act: 'check-updates' });
+return h('div', { class: 'card parch' }, h('h3', { text: 'Updates' }), h('div', { class: 'row', style: { flexWrap: 'wrap' } }, check), status);
+};
 modal({
 title: 'Settings',
 onClose: () => app.saveSettings(),
@@ -46126,6 +46171,7 @@ inp.checked = !lab.state.simpleMode;
 inp.addEventListener('change', () => { lab.state.setSimple(!inp.checked); lab.save(); });
 return h('div', { class: 'toggle-row' }, h('span', { text: 'Complex customers' }), inp);
 })(), h('div', { class: 'small muted', text: 'Off (the default): each customer asks for a potion of an effect at a concentration — weaker pays less, and the purer and better tested, the more they pay; your formulas and your staff can serve them all. On: every order names an exact range for each effect and its limits. New customers follow the choice.' })) : null,
+updatesSection(),
 saveSection,
 h('div', { class: 'small muted credits', text: 'The Alchemist’s Shop — Astra uses Pixelify Sans (SIL Open Font License). Runs fully offline.' }),
 ],
@@ -46134,7 +46180,7 @@ h('div', { class: 'small muted credits', text: 'The Alchemist’s Shop — Astra
 return { fxChips, openShop, licencePerks, openStone, openIngredient, openHint, openBottleSize, showGameOver, showDaySummary, showAnalysis, SAMPLE_REFRESH_MS, openRecipes, renderRecipes, openJournal, renderJournal, openPause, openReceiver, openHelp, openSettings, jarCanvas };
 })();
 // src/ui/trade.js
-const __m196 = (() => {
+const __m197 = (() => {
 const { effectReading } = __m142;
 const { h, btn, modal, toast, coins, clear, starsText } = __m79;
 const { icon } = __m80;
@@ -46440,7 +46486,7 @@ return `${n === null ? '' : starsText(n, MAX_STARS) + ' '}${claimSummary(label.c
 return { openIdentify, openNegotiation, showDeal, followUpCard, claimSummary, accuracyTitle, labelLine, EFFECT_BY_KEY };
 })();
 // src/ui/tutorial.js
-const __m197 = (() => {
+const __m198 = (() => {
 const { h, btn, placeToasts } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
@@ -46538,7 +46584,7 @@ placeToasts();
 return { HintDock };
 })();
 // src/ui/training.js
-const __m198 = (() => {
+const __m199 = (() => {
 const { h, btn, placeToasts, confirmDialog, toast } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
@@ -47150,11 +47196,11 @@ void LESSONS; void EFFECT_BY_KEY;
 return { renderTraining, startLessonFrom, LessonCoach, SCRIPTED };
 })();
 // src/ui/inventory.js
-const __m199 = (() => {
+const __m200 = (() => {
 const { h, btn, clear } = __m79;
 const { icon } = __m80;
 const { openIngredient, openStone } = __m181;
-const { ingredientPicture, effectStripe } = __m193;
+const { ingredientPicture, effectStripe } = __m194;
 const { inventoryGroups } = __m124;
 const { EFFECT_BY_KEY } = __m11;
 const rgb = (c) => `rgb(${c.map((x) => Math.round(x * 255)).join(',')})`;
@@ -47450,7 +47496,7 @@ jars.forEach((j, k) => { j.classList.toggle('ins-before', k === at); j.classList
 return { InventoryDrawer };
 })();
 // src/ui/aging.js
-const __m201 = (() => {
+const __m202 = (() => {
 const { h, btn, toast } = __m79;
 const { icon } = __m80;
 const { drawGlassBottle } = __m145;
@@ -47591,7 +47637,7 @@ return box;
 return { bottleArt, chargers, loadCharge, agingBlock };
 })();
 // src/art/shop-windows.js
-const __m202 = (() => {
+const __m203 = (() => {
 const { art } = __m56;
 const { EFFECT_BY_KEY } = __m11;
 const STOCK = 4;
@@ -47707,7 +47753,7 @@ return out;
 return { bottleShape, glows, bottleWidth, drawBottle, placeBottles, dressSquare };
 })();
 // src/art/wood.js
-const __m205 = (() => {
+const __m206 = (() => {
 const { P, rnd } = __m56;
 const WOOD = [...P.oak];
 const tone = (ramp, i) => ramp[Math.max(0, Math.min(ramp.length - 1, Math.round(i)))];
@@ -47755,7 +47801,7 @@ a.frame(x - 1, y - 1, w + 2, h + 2, tone(ramp, o.base - 3));
 return { WOOD, tone, lightField, planks, board, panel };
 })();
 // src/art/pixfont.js
-const __m206 = (() => {
+const __m207 = (() => {
 const CAPS = {
 A: ['.#.', '#.#', '###', '#.#', '#.#'], B: ['##.', '#.#', '##.', '#.#', '##.'], C: ['.##', '#..', '#..', '#..', '.##'],
 D: ['##.', '#.#', '#.#', '#.#', '##.'], E: ['###', '#..', '##.', '#..', '###'], F: ['###', '#..', '##.', '#..', '#..'],
@@ -47815,13 +47861,13 @@ return stamp(a, Math.round(x - w / 2), y, s, c, o);
 return { glyph, textWidth, stamp, stampCentred };
 })();
 // src/art/counter-paint.js
-const __m204 = (() => {
+const __m205 = (() => {
 const { falloff } = __m152;
 const { art, P, INK, rnd, mix } = __m56;
-const { WOOD, tone, lightField, planks, board } = __m205;
+const { WOOD, tone, lightField, planks, board } = __m206;
 const { layBlocks, course } = __m156;
 const { shopStyle } = __m167;
-const { stamp, stampCentred, textWidth } = __m206;
+const { stamp, stampCentred, textWidth } = __m207;
 const K = 3;
 const RW = 271;
 const RH = 189;
@@ -48293,7 +48339,7 @@ const SHADOW = mix(P.oak[0], P.ink[0], 0.5);
 return { K, RW, RH, WIN, inWindow, BREWS, bottle, book, jar, crystals, sack, chest, parcel, SHELVES, ALC, paintRoom, THINGS, CAB_W, CAB_H, CAB_PARTS, paintCabinet, SHUT_W, SHUT_H, paintShutters, BAR_W, BAR_H, paintBar, SHADOW };
 })();
 // src/art/art-url.js
-const __m207 = (() => {
+const __m208 = (() => {
 const urls = new Map();
 const hasDom = typeof document !== 'undefined' && typeof document.createElement === 'function';
 function artUrl(key, make) {
@@ -48306,9 +48352,9 @@ return u;
 return { artUrl };
 })();
 // src/art/counter-room.js
-const __m203 = (() => {
-const { K, RW, RH, WIN, ALC, SHELVES, THINGS, paintRoom } = __m204;
-const { artUrl } = __m207;
+const __m204 = (() => {
+const { K, RW, RH, WIN, ALC, SHELVES, THINGS, paintRoom } = __m205;
+const { artUrl } = __m208;
 const ROOM_W = RW * K;
 const ROOM_H = RH * K;
 const WINDOW_BOX = { x: WIN.x * K, y: WIN.y * K, w: WIN.w * K, h: WIN.h * K };
@@ -48356,9 +48402,9 @@ id: t.id, x: t.x * K, y: t.y * K, w: a.w * K, h: a.h * K, motion: t.motion, px: 
 return { ROOM_W, ROOM_H, WINDOW_BOX, POTION_SHELVES, counterRoomUrl, thingUrl, ROOM_OBJECTS };
 })();
 // src/art/counter-cabinet.js
-const __m208 = (() => {
-const { K, CAB_W, CAB_H, CAB_PARTS, SHUT_W, SHUT_H, BAR_W, BAR_H, paintCabinet, paintShutters, paintBar } = __m204;
-const { artUrl } = __m207;
+const __m209 = (() => {
+const { K, CAB_W, CAB_H, CAB_PARTS, SHUT_W, SHUT_H, BAR_W, BAR_H, paintCabinet, paintShutters, paintBar } = __m205;
+const { artUrl } = __m208;
 const CABINET_W = CAB_W * K;
 const CABINET_H = CAB_H * K;
 const CABINET_PARTS = Object.fromEntries(Object.entries(CAB_PARTS).map(([k, v]) => [k, v.map((n) => n * K)]));
@@ -48370,7 +48416,7 @@ const SHUTTER_BAR_BOX = [bx / SHUT_W, by / SHUT_H, (bx + BAR_W) / SHUT_W, (by + 
 return { CABINET_W, CABINET_H, CABINET_PARTS, cabinetUrl, shuttersUrl, shutterBarUrl, SHUTTER_BAR_BOX };
 })();
 // src/art/city-squares.js
-const __m209 = (() => {
+const __m210 = (() => {
 const { TOWN_W, TOWN_H } = __m166;
 const { piazza } = __m165;
 const { cityDef, HOME } = __m65;
@@ -48448,7 +48494,7 @@ const SQUARE_KINDS = Object.keys(KINDS);
 return { squareOf, whenSquare, SQUARE_KINDS };
 })();
 // src/art/sky-life.js
-const __m211 = (() => {
+const __m212 = (() => {
 const { P } = __m56;
 const { TOWN_W } = __m166;
 const { slate, haze, parch, ink } = P;
@@ -48515,13 +48561,13 @@ return out;
 return { lifeAt };
 })();
 // src/ui/crowd.js
-const __m210 = (() => {
+const __m211 = (() => {
 const { PIAZZA, TOWN_W, TOWN_H, TOWN_FINE, lampLight, squareLampsOn, townLand } = __m166;
-const { squareOf } = __m209;
+const { squareOf } = __m210;
 const { detailedStroller, STROLL_W, STROLL_H, STROLL_FOOT, STROLL_TALL, PEOPLE } = __m158;
 const { lit } = __m160;
 const { art, P } = __m56;
-const { lifeAt } = __m211;
+const { lifeAt } = __m212;
 const CROWD_K = 8;
 const BODY = STROLL_TALL / STROLL_H;
 const FOOT_Y = STROLL_FOOT.y + 1;
@@ -48800,7 +48846,7 @@ ctx.globalAlpha = 1;
 return { CROWD_K, Crowd };
 })();
 // src/art/squares/motion.js
-const __m212 = (() => {
+const __m213 = (() => {
 const { falloff, flicker } = __m152;
 const { BACKDROPS } = __m162;
 const { squareLampsOn } = __m166;
@@ -49103,7 +49149,7 @@ for (const p of PARTS[sq.id] || []) p.paint(out, sq.art, lit, p.rect, time, sky)
 return { motionRects, paintMotion };
 })();
 // src/ui/counter-physics.js
-const __m214 = (() => {
+const __m215 = (() => {
 const GRAVITY = 2600;
 const DT = 1 / 240;
 const ITER = 8;
@@ -49454,10 +49500,10 @@ function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
 return { GRAVITY, Body, World, outline, RESPAWN_MS, TIDY_MS };
 })();
 // src/ui/counter-things.js
-const __m213 = (() => {
+const __m214 = (() => {
 const { h } = __m79;
-const { ROOM_W, ROOM_H, thingUrl } = __m203;
-const { World } = __m214;
+const { ROOM_W, ROOM_H, thingUrl } = __m204;
+const { World } = __m215;
 const { currentLanguage } = __m182;
 const TAP_SLOP = { mouse: 6, pen: 8, touch: 14 };
 const MAX_FINGER = 4000;
@@ -49594,7 +49640,7 @@ el.addEventListener('animationend', (e) => { if (e.target === el) el.classList.r
 return { roomWorld };
 })();
 // src/ui/views/counter.js
-const __m200 = (() => {
+const __m201 = (() => {
 const { CRYSTAL_THRESHOLD } = __m76;
 const { PROFILE_BY_KEY, collectorPrice } = __m75;
 const { stoneMain } = __m96;
@@ -49610,12 +49656,12 @@ const { techniqueById } = __m4;
 const { EFFECT_INDEX, NFX, EFFECT_BY_KEY, EFFECT_KEYS, effectPercent, isTrace } = __m11;
 const { missingEffects, summarize } = __m78;
 const { labelStars, MAX_STARS } = __m74;
-const trade = __m196;
+const trade = __m197;
 const { describeColor, rgbToHex } = __m5;
 const { viscosityClass } = __m122;
 const panels = __m181;
 const { shortName } = __m59;
-const { bottleArt, loadCharge } = __m201;
+const { bottleArt, loadCharge } = __m202;
 const { drawBottle } = __m145;
 const { potionNet } = __m130;
 const { calendar, maxReturnDays, returnFactor, patienceLeft, patienceMood, patienceFactor, orderById } = __m67;
@@ -49628,20 +49674,20 @@ const { faceUrl, figureUrl } = __m169;
 const { TOWN_W, TOWN_H, TOWN_FINE, PIAZZA, paintSquare, openSky, townSky } = __m166;
 const { STROLL_TALL } = __m158;
 const { BACKDROPS } = __m162;
-const { dressSquare } = __m202;
+const { dressSquare } = __m203;
 const { FIGURE_W, FIGURE_H } = __m158;
-const { counterRoomUrl, ROOM_W, ROOM_H, WINDOW_BOX, ROOM_OBJECTS, POTION_SHELVES } = __m203;
-const { cabinetUrl, CABINET_W, CABINET_H, CABINET_PARTS, shuttersUrl, shutterBarUrl, SHUTTER_BAR_BOX } = __m208;
-const { squareOf, whenSquare } = __m209;
-const { cityBanner } = __m194;
+const { counterRoomUrl, ROOM_W, ROOM_H, WINDOW_BOX, ROOM_OBJECTS, POTION_SHELVES } = __m204;
+const { cabinetUrl, CABINET_W, CABINET_H, CABINET_PARTS, shuttersUrl, shutterBarUrl, SHUTTER_BAR_BOX } = __m209;
+const { squareOf, whenSquare } = __m210;
+const { cityBanner } = __m195;
 const { CITIES, HOME, cityDef } = __m65;
 const { RANKS } = __m66;
-const { Crowd } = __m210;
+const { Crowd } = __m211;
 const { skyAt } = __m160;
 const { css } = __m56;
 const { shopStyle } = __m167;
-const { motionRects, paintMotion } = __m212;
-const { roomWorld } = __m213;
+const { motionRects, paintMotion } = __m213;
+const { roomWorld } = __m214;
 function sprite(name, cls) {
 const [width,height]=roomSize(name);
 return h('img', { class: cls, src: roomUrl(name), width:String(width), height:String(height), alt: '', draggable: 'false' });
@@ -50869,7 +50915,7 @@ unseen ? h('span', { class: 'muted', text: ` ${seen.length ? '· ' : ''}${unseen
 return { CounterView };
 })();
 // src/rendering/crisp.js
-const __m216 = (() => {
+const __m217 = (() => {
 const RESOLUTIONS = /** @type {const} */ ([1, 2, 3, 4]);
 const VERT = `#version 300 es
 layout(location = 0) in vec2 p;
@@ -51200,7 +51246,7 @@ this.src.style.opacity = '0';
 return { RESOLUTIONS, UpscaledCanvas };
 })();
 // src/visual/env/paint.js
-const __m219 = (() => {
+const __m220 = (() => {
 const { Pixels } = __m50;
 const { rasterize } = __m49;
 const { Model } = __m37;
@@ -51491,7 +51537,7 @@ cv.set(x, y, pack([c[0] + d, c[1] + d, c[2] + d]));
 return { SCENE_W, SCENE_H, CELL, Canvas, sky, ramp, hex, mixPacked, pack, unpack };
 })();
 // src/visual/env/stone.js
-const __m222 = (() => {
+const __m223 = (() => {
 const { hash2, noise2 } = __m51;
 const { mixPacked } = __m33;
 function cobble(x, y, o) {
@@ -51575,11 +51621,11 @@ return e > 0.98 ? null : { bx, by, r, id, e };
 return { cobble, pebble };
 })();
 // src/visual/env/side.js
-const __m221 = (() => {
+const __m222 = (() => {
 const { fbm1, fbm2, hash2, noise2 } = __m51;
 const { mixPacked, pack, hex } = __m33;
-const { CELL } = __m219;
-const { cobble } = __m222;
+const { CELL } = __m220;
+const { cobble } = __m223;
 const snap = (v) => v - (((v % CELL) + CELL) % CELL);
 const col = (h) => pack(hex(h));
 const COBBLE_FINE = 0.8;
@@ -52067,12 +52113,12 @@ return out.filter((_, i) => i % Math.max(1, Math.floor(out.length / n)) === 0).s
 return { col, COBBLE_FINE, far, heights, dip, raise, soften, fillSolid, blob, paintTerrain, STRATA, hanging, paintGrass, pool, markOpen, ledges, surfaceAt, silhouette, mountains, rockFace, treeShape, glow, drips };
 })();
 // src/visual/env/cave.js
-const __m220 = (() => {
+const __m221 = (() => {
 const { falloff } = __m152;
 const { fbm1, fbm2, hash2 } = __m51;
 const { mixPacked } = __m33;
-const { col, far } = __m221;
-const { cobble } = __m222;
+const { col, far } = __m222;
+const { cobble } = __m223;
 function farPillars(cv, o) {
 const fill = col(o.fill), rim = o.rim ? col(o.rim) : fill, W = cv.W;
 for (let i = 0; i < o.n; i++) {
@@ -52413,7 +52459,7 @@ const LAVA_VEINS = (seed) => ({ from: ['#ffd060', '#ffb040', '#ff8a2a', '#e05a18
 return { farPillars, fog, caveFrame, vines, moss, glowShrooms, torch, fall, ruins, finish, ledgeTops, veins, WATER_VEINS, LAVA_VEINS };
 })();
 // src/visual/env/legible.js
-const __m223 = (() => {
+const __m224 = (() => {
 const { hash2, fbm2, noise2 } = __m51;
 const { mixPacked } = __m33;
 const { Rng } = __m3;
@@ -52582,9 +52628,9 @@ if (f !== 1 || add) L[k] = saturate(scale(c, f, add), f > 1 ? 1.05 : 1);
 return { legible };
 })();
 // src/visual/env/flourish.js
-const __m224 = (() => {
+const __m225 = (() => {
 const { hash2 } = __m51;
-const { col } = __m221;
+const { col } = __m222;
 const FLORA = {
 steppe: {
 kinds: [['tuft', 5], ['spike', 1.2], ['daisy', 1.2], ['bloom', 0.8]], rate: 0.26,
@@ -52878,7 +52924,7 @@ else if (berry && h > 0.95 && free(cx + side, yy)) cv.set(cx + side, yy, berry);
 return { flourish };
 })();
 // src/visual/env/grade.js
-const __m225 = (() => {
+const __m226 = (() => {
 const GRADE_FULL = {
 meadow: [0.42, 1.32, 0.5], forest: [0.4, 1.28, 0.5], netherwood: [0.34, 1.3, 0.46], river: [0.42, 1.3, 0.5],
 quarry: [0.38, 1.26, 0.48], moonfen: [0.34, 1.3, 0.44], crags: [0.36, 1.25, 0.48],
@@ -52954,8 +53000,8 @@ return ((c & 0xff000000) | (Math.round(((c >>> 16) & 255) * f) << 16) | (Math.ro
 return { grade, soften };
 })();
 // src/visual/env/kit.js
-const __m227 = (() => {
-const { ramp, hex } = __m219;
+const __m228 = (() => {
+const { ramp, hex } = __m220;
 const { Rng, hashString } = __m3;
 const { shift } = __m33;
 function palette(spec) {
@@ -52979,7 +53025,7 @@ const lx = (cv, v) => Math.round((v * cv.W) / LAYOUT_W);
 return { palette, vary, streamOf, LAYOUT_W, lx };
 })();
 // src/visual/env/foliage.js
-const __m229 = (() => {
+const __m230 = (() => {
 const { Model, bezier } = __m37;
 let groups = 0;
 const swayGroup = () => ++groups;
@@ -53134,9 +53180,9 @@ return m;
 return { swayGroup, leaf, cluster, strand, grove };
 })();
 // src/visual/env/objects.js
-const __m228 = (() => {
+const __m229 = (() => {
 const { Model, blade, PROFILES, bezier, lumpy, ellipse, polygon } = __m37;
-const { cluster, strand, grove, swayGroup } = __m229;
+const { cluster, strand, grove, swayGroup } = __m230;
 const R = (rng) => () => rng.next();
 function leafBlock(x, y, hw, hh, rnd) {
 const c = Math.max(1, Math.round(Math.min(hw, hh) * 0.4)), j = () => Math.round((rnd() - 0.5) * 2);
@@ -53493,8 +53539,8 @@ return m;
 return { leafBlock, crown, pad, branchTree, tree, branch, bush, boulder, reeds, fern, tuft, log, stump, mushroom, cloud, beam, crane, ladder, cart, crate, fence, skep, basalt, spire, cairn, scaffold, wheel };
 })();
 // src/visual/env/trees.js
-const __m230 = (() => {
-const { branchTree, tree } = __m228;
+const __m231 = (() => {
+const { branchTree, tree } = __m229;
 const { Rng } = __m3;
 const { pack, hex } = __m33;
 function treeRow(cv, rng, pal, o) {
@@ -53554,12 +53600,12 @@ return out;
 return { treeRow, terrainTrees };
 })();
 // src/visual/env/meadow-vista.js
-const __m231 = (() => {
-const { sky } = __m219;
-const { palette, vary, lx } = __m227;
-const { silhouette, mountains, treeShape, glow } = __m221;
-const { fog } = __m220;
-const { cloud } = __m228;
+const __m232 = (() => {
+const { sky } = __m220;
+const { palette, vary, lx } = __m228;
+const { silhouette, mountains, treeShape, glow } = __m222;
+const { fog } = __m221;
+const { cloud } = __m229;
 const { pack } = __m33;
 function meadowPalette(s) {
 return vary(palette({
@@ -53589,14 +53635,14 @@ return [sx, sy];
 return { meadowPalette, paintMeadowVista };
 })();
 // src/visual/env/meadow.js
-const __m226 = (() => {
-const { streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, drips, ledges } = __m221;
-const { caveFrame, vines, moss, veins, WATER_VEINS } = __m220;
-const { fence, skep, boulder } = __m228;
-const { terrainTrees } = __m230;
+const __m227 = (() => {
+const { streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, drips, ledges } = __m222;
+const { caveFrame, vines, moss, veins, WATER_VEINS } = __m221;
+const { fence, skep, boulder } = __m229;
+const { terrainTrees } = __m231;
 const { Model, lumpy } = __m37;
-const { meadowPalette, paintMeadowVista } = __m231;
+const { meadowPalette, paintMeadowVista } = __m232;
 function compose(cv, seed) {
 const W = cv.W, H = cv.H, s = (p) => streamOf(seed, 'meadow', p);
 const pal = meadowPalette(s);
@@ -53675,13 +53721,13 @@ cv.meta.horizon = 120;
 return { compose };
 })();
 // src/visual/env/forest.js
-const __m232 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, raise, fillSolid, blob, paintTerrain, markOpen, surfaceAt, col, drips, ledges, hanging } = __m221;
-const { fog, moss, glowShrooms } = __m220;
-const { fern, log, stump } = __m228;
-const { treeRow, terrainTrees } = __m230;
+const __m233 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, raise, fillSolid, blob, paintTerrain, markOpen, surfaceAt, col, drips, ledges, hanging } = __m222;
+const { fog, moss, glowShrooms } = __m221;
+const { fern, log, stump } = __m229;
+const { treeRow, terrainTrees } = __m231;
 const { hash2 } = __m51;
 function paintForestDistance(cv, seed, still = false) {
 const s = (p) => streamOf(seed, 'forest', p);
@@ -53766,13 +53812,13 @@ for (let i = 0, n = 0; i < 14 && n < 6; i++) if (cv.place(fern(fr, fr.int(8, 13)
 return { paintForestDistance, compose, roots, litter, ferns };
 })();
 // src/visual/env/river.js
-const __m233 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, ledges, paintTerrain, pool, markOpen, surfaceAt, silhouette, mountains, treeShape } = __m221;
-const { caveFrame, farPillars, fog, vines, moss, glowShrooms, ledgeTops, veins, WATER_VEINS } = __m220;
-const { reeds, beam, cloud } = __m228;
-const { terrainTrees } = __m230;
+const __m234 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, ledges, paintTerrain, pool, markOpen, surfaceAt, silhouette, mountains, treeShape } = __m222;
+const { caveFrame, farPillars, fog, vines, moss, glowShrooms, ledgeTops, veins, WATER_VEINS } = __m221;
+const { reeds, beam, cloud } = __m229;
+const { terrainTrees } = __m231;
 const { Model } = __m37;
 function compose(cv, seed) {
 const W = cv.W, H = cv.H, s = (p) => streamOf(seed, 'river', p);
@@ -53851,13 +53897,13 @@ cv.meta.horizon = 116;
 return { compose };
 })();
 // src/visual/env/quarry.js
-const __m234 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { fillSolid, blob, ledges, paintTerrain, markOpen, glow, drips, silhouette, mountains } = __m221;
-const { fog, moss, torch, ledgeTops } = __m220;
-const { crane, ladder, cart, crate, beam, boulder, scaffold, wheel, cloud } = __m228;
-const { terrainTrees } = __m230;
+const __m235 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { fillSolid, blob, ledges, paintTerrain, markOpen, glow, drips, silhouette, mountains } = __m222;
+const { fog, moss, torch, ledgeTops } = __m221;
+const { crane, ladder, cart, crate, beam, boulder, scaffold, wheel, cloud } = __m229;
+const { terrainTrees } = __m231;
 const { Model } = __m37;
 const { Rng } = __m3;
 function compose(cv, seed) {
@@ -53961,13 +54007,13 @@ cv.meta.horizon = 100;
 return { compose };
 })();
 // src/visual/env/moonfen.js
-const __m235 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, ledges, paintTerrain, pool, markOpen, surfaceAt, glow, silhouette, treeShape } = __m221;
-const { caveFrame, farPillars, fog, vines, moss, ruins, glowShrooms, veins, WATER_VEINS } = __m220;
-const { reeds, spire, cairn } = __m228;
-const { terrainTrees } = __m230;
+const __m236 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, ledges, paintTerrain, pool, markOpen, surfaceAt, glow, silhouette, treeShape } = __m222;
+const { caveFrame, farPillars, fog, vines, moss, ruins, glowShrooms, veins, WATER_VEINS } = __m221;
+const { reeds, spire, cairn } = __m229;
+const { terrainTrees } = __m231;
 const { fbm2 } = __m51;
 const { pack } = __m33;
 function compose(cv, seed) {
@@ -54067,13 +54113,13 @@ cv.meta.horizon = 124;
 return { compose };
 })();
 // src/visual/env/crags.js
-const __m236 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, blob, ledges, paintTerrain, pool, markOpen, glow, drips, silhouette, col, rockFace } = __m221;
-const { caveFrame, farPillars, fog, moss, fall, veins, LAVA_VEINS } = __m220;
-const { basalt, spire, cloud } = __m228;
-const { terrainTrees } = __m230;
+const __m237 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, blob, ledges, paintTerrain, pool, markOpen, glow, drips, silhouette, col, rockFace } = __m222;
+const { caveFrame, farPillars, fog, moss, fall, veins, LAVA_VEINS } = __m221;
+const { basalt, spire, cloud } = __m229;
+const { terrainTrees } = __m231;
 const { fbm1, hash2 } = __m51;
 const { mixPacked } = __m33;
 const { Model, lumpy } = __m37;
@@ -54233,14 +54279,14 @@ cv.set(x, y, c);
 return { compose };
 })();
 // src/visual/env/netherwood.js
-const __m237 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, drips, ledges, glow } = __m221;
-const { caveFrame, farPillars, fog, vines, moss, glowShrooms, veins, WATER_VEINS } = __m220;
-const { mushroom } = __m228;
-const { treeRow, terrainTrees } = __m230;
-const { roots, litter, ferns } = __m232;
+const __m238 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, drips, ledges, glow } = __m222;
+const { caveFrame, farPillars, fog, vines, moss, glowShrooms, veins, WATER_VEINS } = __m221;
+const { mushroom } = __m229;
+const { treeRow, terrainTrees } = __m231;
+const { roots, litter, ferns } = __m233;
 function compose(cv, seed) {
 const W = cv.W, H = cv.H, s = (p) => streamOf(seed, 'netherwood', p);
 const pal = vary(palette({
@@ -54318,15 +54364,15 @@ cv.meta.horizon = 120;
 return { compose };
 })();
 // src/visual/env/exotic.js
-const __m238 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, raise, dip, fillSolid, blob, paintTerrain, pool, markOpen, silhouette, mountains, glow, ledges, treeShape } = __m221;
-const { fog, vines, glowShrooms, ruins, fall, moss } = __m220;
-const { cloud, spire, boulder } = __m228;
-const { terrainTrees } = __m230;
+const __m239 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, raise, dip, fillSolid, blob, paintTerrain, pool, markOpen, silhouette, mountains, glow, ledges, treeShape } = __m222;
+const { fog, vines, glowShrooms, ruins, fall, moss } = __m221;
+const { cloud, spire, boulder } = __m229;
+const { terrainTrees } = __m231;
 const { fbm1, fbm2 } = __m51;
-const { pack, Canvas } = __m219;
+const { pack, Canvas } = __m220;
 function sprite(w, h) { return { w, h, px: new Uint32Array(w * h), x: 0, y: 0 }; }
 function isleSprite(rng, w, h, ground) {
 const M = 6, H = h + M, icv = new Canvas(rng.int(0, 1e9), w, H), seed = rng.int(0, 1e9);
@@ -54667,13 +54713,13 @@ cv.meta.horizon = 122;
 return { skyshard, morphgrove, veilhollow, ghostglass, chronoglass };
 })();
 // src/visual/env/naturals.js
-const __m239 = (() => {
-const { sky } = __m219;
-const { palette, vary, streamOf, lx } = __m227;
-const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, silhouette, mountains, treeShape, glow, drips, ledges } = __m221;
-const { fog, moss, glowShrooms, veins, WATER_VEINS } = __m220;
-const { cloud, boulder, cairn, spire, reeds, tuft } = __m228;
-const { terrainTrees } = __m230;
+const __m240 = (() => {
+const { sky } = __m220;
+const { palette, vary, streamOf, lx } = __m228;
+const { heights, dip, raise, fillSolid, blob, paintTerrain, pool, markOpen, silhouette, mountains, treeShape, glow, drips, ledges } = __m222;
+const { fog, moss, glowShrooms, veins, WATER_VEINS } = __m221;
+const { cloud, boulder, cairn, spire, reeds, tuft } = __m229;
+const { terrainTrees } = __m231;
 const { Model, lumpy } = __m37;
 const { pack } = __m33;
 function stones(cv, pal, rng, x, n, h, mat = 'rock') {
@@ -54863,23 +54909,23 @@ cv.meta.horizon = 130;
 return { steppe, springs, barrows };
 })();
 // src/visual/env/scene.js
-const __m218 = (() => {
-const { Canvas, SCENE_W, SCENE_H } = __m219;
+const __m219 = (() => {
+const { Canvas, SCENE_W, SCENE_H } = __m220;
 const { Pixels } = __m50;
 const { hashString } = __m3;
-const { finish } = __m220;
-const { legible } = __m223;
-const { flourish } = __m224;
-const { grade } = __m225;
-const meadow = __m226;
-const forest = __m232;
-const river = __m233;
-const quarry = __m234;
-const moonfen = __m235;
-const crags = __m236;
-const netherwood = __m237;
-const { skyshard, morphgrove, veilhollow, ghostglass, chronoglass } = __m238;
-const { steppe, springs, barrows } = __m239;
+const { finish } = __m221;
+const { legible } = __m224;
+const { flourish } = __m225;
+const { grade } = __m226;
+const meadow = __m227;
+const forest = __m233;
+const river = __m234;
+const quarry = __m235;
+const moonfen = __m236;
+const crags = __m237;
+const netherwood = __m238;
+const { skyshard, morphgrove, veilhollow, ghostglass, chronoglass } = __m239;
+const { steppe, springs, barrows } = __m240;
 const ENV_VERSION = 19;
 const COMPOSERS = { meadow, forest, netherwood, river, quarry, moonfen, crags, skyshard, morphgrove, veilhollow, ghostglass, chronoglass, steppe, springs, barrows };
 const cache = new Map();
@@ -54929,7 +54975,7 @@ return s;
 return { ENV_VERSION, composeScene, sceneOf, hasScene, adoptScene, SCENE_W, SCENE_H };
 })();
 // src/art/palettes/biomes.js
-const __m241 = (() => {
+const __m242 = (() => {
 const BIOME_PALETTES = {
 forest: {
 ref: 'R10',
@@ -55070,7 +55116,7 @@ const biomePalette = (id) => BIOME_PALETTES[id] || BIOME_PALETTES.forest;
 return { BIOME_PALETTES, biomePalette };
 })();
 // src/art/palettes/references.js
-const __m244 = (() => {
+const __m245 = (() => {
 const REFERENCES = {
 R1: { name: 'cave, ochre-olive', tones: ['#0f0f0f', '#21211f', '#161312', '#1b1918', '#241811', '#36281b', '#483c28', '#5e5232', '#8d7e4a'], glow: ['#b88342', '#e0b964', '#84b053'] },
 R2: { name: 'crimson cave', tones: ['#060304', '#0b0708', '#130e0f', '#211113', '#13080b', '#30201c', '#4a3129', '#674d47'], glow: ['#b64b6b', '#529591'] },
@@ -55104,9 +55150,9 @@ const REFERENCE_COLOURS = new Set([INK.warm, INK.navy, ...[...Object.values(REFE
 return { REFERENCES, CONCEPTS, SQUARE_REFS, INK, REFERENCE_COLOURS };
 })();
 // src/art/redraw/kit.js
-const __m243 = (() => {
+const __m244 = (() => {
 const { art, hex, rnd } = __m56;
-const { INK: INKS } = __m244;
+const { INK: INKS } = __m245;
 const INK = hex(INKS.warm);
 const NAVY = hex(INKS.navy);
 const ramp = (r) => r.map(hex);
@@ -55256,10 +55302,10 @@ const brighter = (r) => { const m = new Map(); r.forEach((c, i) => m.set(c, r[Ma
 return { INK, NAVY, ramp, bayer, layer, outline, bands, clouds, range, foliage, conifer, thatchDome, tiledHouse, bambooFence, brighter };
 })();
 // src/art/redraw/distance.js
-const __m242 = (() => {
+const __m243 = (() => {
 const { rnd, hex } = __m56;
-const { biomePalette } = __m241;
-const { INK, bayer } = __m243;
+const { biomePalette } = __m242;
+const { INK, bayer } = __m244;
 function noise1(x, seed) {
 const i = Math.floor(x), f = x - i, t = f * f * (3 - 2 * f);
 return rnd(i, seed, 71) * (1 - t) + rnd(i + 1, seed, 71) * t;
@@ -55446,13 +55492,13 @@ return out;
 return { paintDistance, skyColours };
 })();
 // src/rendering/wild-materials.js
-const __m240 = (() => {
+const __m241 = (() => {
 const { Pixels } = __m50;
 const { hashString } = __m3;
 const { pixelColor } = __m57;
 const { INK, P, rnd, hex, mix } = __m56;
-const { biomePalette } = __m241;
-const { paintDistance } = __m242;
+const { biomePalette } = __m242;
+const { paintDistance } = __m243;
 const BW = 8, BH = 4;
 const SHAPE = {
 netherwood: { cave: true },
@@ -55757,9 +55803,9 @@ return s;
 return { paintBackdrop, wildBackdropOf, loadWildMaterials, wildMaterialKey, paintMaterialScene, LAVA_COLS, lavaNet, materialScene, adoptMaterialScene, forgetMaterialScenes, skyMaskOf };
 })();
 // src/rendering/scene-pool.js
-const __m217 = (() => {
-const { hasScene, adoptScene, sceneOf } = __m218;
-const { adoptMaterialScene } = __m240;
+const __m218 = (() => {
+const { hasScene, adoptScene, sceneOf } = __m219;
+const { adoptMaterialScene } = __m241;
 const WORKER_URL = 'scene-worker.becbf9a7cc.js';
 let worker = null;
 let nextId = 1;
@@ -55806,13 +55852,13 @@ return /** @type {Promise<void>} */ (p);
 return { WORKER_URL, requestScene };
 })();
 // src/rendering/wild-scene.js
-const __m245 = (() => {
-const { sceneOf, SCENE_W, SCENE_H } = __m218;
+const __m246 = (() => {
+const { sceneOf, SCENE_W, SCENE_H } = __m219;
 const { MIN_HIT } = __m173;
 const { hashString } = __m3;
 const { softLight, flicker } = __m152;
 const { frameMount } = __m53;
-const { materialScene, wildMaterialKey, forgetMaterialScenes, skyMaskOf, LAVA_COLS } = __m240;
+const { materialScene, wildMaterialKey, forgetMaterialScenes, skyMaskOf, LAVA_COLS } = __m241;
 const canvases = new Map();
 function sceneCanvas(region, seed, style = 'classic') {
 const sc = materialScene(sceneOf(region, seed), region, seed, style);
@@ -56472,7 +56518,7 @@ trickles(ctx, meta.trickles || [], t, '#5a4e4c', '#3e3438');
 return { sceneCanvas, forgetSceneCanvases, windAt, crosses, SceneTouch, sceneTouch, swayPixels, sceneFrame, sceneCutout, sceneGlow, lavaLayer, findAnchors, PlantGround, mountOrder, plantBox, hitPlant, animateRegion, SCENE_W, SCENE_H };
 })();
 // src/rendering/ragdoll.js
-const __m246 = (() => {
+const __m247 = (() => {
 const GRAVITY = 640;
 const STEP = 1 / 120;
 const FRICTION = 380;
@@ -56726,8 +56772,8 @@ ctx.imageSmoothingEnabled = smooth;
 return { GRAVITY, STEP, FRICTION, Ragdoll };
 })();
 // src/rendering/exotic-fx.js
-const __m247 = (() => {
-const { sceneOf, SCENE_W, SCENE_H } = __m218;
+const __m248 = (() => {
+const { sceneOf, SCENE_W, SCENE_H } = __m219;
 const states = new Map();
 function canvasOf(s) {
 if (s.cv) return s.cv;
@@ -56917,7 +56963,7 @@ for (let i = 0; i < 12; i++) { const dir = i % 4 === 0 ? -1 : 1, age = ((t * 0.1
 return { isleAt, isleShift, hasExotic, exoticPush, exoticStep, exoticDraw };
 })();
 // src/rendering/wild-night.js
-const __m248 = (() => {
+const __m249 = (() => {
 const { skyAt } = __m160;
 const { paintSky } = __m160;
 const { daylight, hourAt } = __m102;
@@ -57001,7 +57047,7 @@ function forgetNightSkies() { skies.clear(); }
 return { gradeOf, gradeNow, drawSky, gradeCanvas, skyLayer, forgetNightSkies };
 })();
 // src/rendering/night-lamps.js
-const __m249 = (() => {
+const __m250 = (() => {
 const { art, P } = __m56;
 const { falloff, flicker } = __m152;
 const LAMP_TINT = [255, 196, 128];
@@ -57125,7 +57171,7 @@ ctx.restore();
 return { LAMP_TINT, LAMP_GLOW, lampsOn, breathe, lampAt, drawLampPosts, NightLamps };
 })();
 // src/rendering/procedural-animal.js
-const __m251 = (() => {
+const __m252 = (() => {
 const { Rng } = __m3;
 const { drawAnimal } = __m73;
 const { proceduralSpecies } = __m71;
@@ -57160,7 +57206,7 @@ return sprite;
 return { proceduralAnimalLook, proceduralAnimalSprite };
 })();
 // src/rendering/punch.js
-const __m252 = (() => {
+const __m253 = (() => {
 const CONTRAST = 1.4, SATURATE = 1.3;
 const INK = [20, 12, 16, 235], HALO = [255, 244, 220, 70];
 function punchSprite(d, w, h, o = {}) {
@@ -57198,22 +57244,22 @@ for (const i of halo) d.set(HALO, i * 4);
 return { punchSprite };
 })();
 // src/rendering/polished-animals.js
-const __m253 = (() => {
+const __m254 = (() => {
 const { ANIMAL_SPRITES } = __m73;
 const POLISHED_ANIMALS = ANIMAL_SPRITES;
 return { POLISHED_ANIMALS };
 })();
 // src/rendering/rabbit.js
-const __m250 = (() => {
+const __m251 = (() => {
 const { proceduralWorldSeed } = __m12;
-const { proceduralAnimalLook, proceduralAnimalSprite } = __m251;
+const { proceduralAnimalLook, proceduralAnimalSprite } = __m252;
 const { Rng, hashString } = __m3;
 const { PAL, makeCanvas } = __m146;
 const { RABBIT_MARKS } = __m68;
 const { KINDS, bodyOf } = __m70;
-const { punchSprite } = __m252;
-const { ANIMAL_SPRITES } = __m191;
-const { POLISHED_ANIMALS } = __m253;
+const { punchSprite } = __m253;
+const { ANIMAL_SPRITES } = __m192;
+const { POLISHED_ANIMALS } = __m254;
 const { VARIANT_COATS } = __m72;
 const RABBIT_W = 48;
 const RABBIT_H = 40;
@@ -59215,7 +59261,7 @@ ctx.fillRect(fx, fy, RABBIT_W, RABBIT_H);
 return { RABBIT_W, RABBIT_H, rabbitLevels, rabbitPose, rabbitPace, rabbitAnchors, variantOf, animLength, rabbitSpriteKey, drawRabbitSprite, clearRabbitSprites, drawRabbit };
 })();
 // src/golems/soil.js
-const __m256 = (() => {
+const __m257 = (() => {
 const { rnd, mix } = __m56;
 const AIR = 0, SOIL = 1, ROCK = 2, ICE = 3;
 const SPOILED = 128;
@@ -59543,7 +59589,7 @@ return u;
 return { AIR, SPOILED, BUILT_WALL, darken, Terrain, builtColour, rle, unrle, SOIL, ROCK, ICE, BUILT_ROOF };
 })();
 // src/golems/form.js
-const __m257 = (() => {
+const __m258 = (() => {
 const MAX_PARTS = 12;
 const KINDS = /** @type {PartKind[]} */ (['arm', 'arm', 'leg', 'leg', 'tentacle', 'tentacle', 'horn', 'wing', 'tail', 'spikes', 'stalk']);
 const pick = (xs, r) => xs[Math.floor(r() * xs.length)];
@@ -59650,12 +59696,12 @@ return out;
 return { MAX_PARTS, newPart, mutate, growParts, animated, gaitOf, formStrokes };
 })();
 // src/golems/render.js
-const __m255 = (() => {
-const { Terrain, AIR, SOIL, ROCK, ICE, SPOILED, darken } = __m256;
-const { formStrokes } = __m257;
+const __m256 = (() => {
+const { Terrain, AIR, SOIL, ROCK, ICE, SPOILED, darken } = __m257;
+const { formStrokes } = __m258;
 const { hex, rnd, mix } = __m56;
-const { biomePalette } = __m241;
-const { paintDistance } = __m242;
+const { biomePalette } = __m242;
+const { paintDistance } = __m243;
 const { hashString } = __m3;
 function soilPalette(biome) {
 const P = biomePalette(biome);
@@ -59848,9 +59894,9 @@ return out.slice(0, 16);
 return { soilPalette, wildTerrain, TANK_W, tankTerrain, GroundPainter, cellColour, GOLEM_W, golemSprite, sampleBody, TANK_H, GOLEM_H, Terrain, AIR, SOIL, ROCK, ICE };
 })();
 // src/golems/matter.js
-const __m261 = (() => {
-const { AIR, SOIL, ICE, SPOILED } = __m256;
-const { cellColour } = __m255;
+const __m262 = (() => {
+const { AIR, SOIL, ICE, SPOILED } = __m257;
+const { cellColour } = __m256;
 const { css } = __m56;
 const G = 220, MAX_GRAINS = 1400, MAX_FIRES = 420;
 const ASH = 0xff3a3a40, CHALK = 0xffeef2f4, SNOW = 0xfffff4e8, POISON = 0xff58b070, DEAD = 0xff8a8690;
@@ -60127,7 +60173,7 @@ return this.grains.length > 0 || this.fires.size > 0 || this.clouds.length > 0;
 return { ASH, Matter, CHALK, SNOW, POISON, DEAD };
 })();
 // src/golems/aggression.js
-const __m262 = (() => {
+const __m263 = (() => {
 const { Rng, hashString } = __m3;
 const AGGRO_MIN = 0.08, AGGRO_MAX = 0.5;
 const AGGRESSION = {
@@ -60155,15 +60201,15 @@ return false;
 return { AGGRO_MIN, AGGRESSION, aggroAt, aggressive, AGGRO_MAX };
 })();
 // src/golems/moods.js
-const __m260 = (() => {
+const __m261 = (() => {
 const { EFFECT_BY_KEY } = __m11;
-const { GOLEM_H } = __m255;
+const { GOLEM_H } = __m256;
 const { BODY_GRAINS, MAX_MASS, degenRate, DEGEN_PEAK } = __m100;
-const { SOIL, SPOILED, darken } = __m256;
+const { SOIL, SPOILED, darken } = __m257;
 const { mix } = __m56;
-const { DEAD } = __m261;
-const { aggressive, aggroAt } = __m262;
-const { mutate, growParts } = __m257;
+const { DEAD } = __m262;
+const { aggressive, aggroAt } = __m263;
+const { mutate, growParts } = __m258;
 const rgb = (c) => `rgb(${Math.round(c[0] * 255)},${Math.round(c[1] * 255)},${Math.round(c[2] * 255)})`;
 const fxColour = (key) => rgb(EFFECT_BY_KEY[key]?.color || [1, 1, 1]);
 const fxPacked = (key) => {
@@ -60438,13 +60484,13 @@ vitality(a) { a.g.vigor = 0; },
 return { fxColour, fxPacked, LINGER, holdOf, fadeOf, moodSpan, SHOW_MAX, DEGEN_WEAR, addMood, degenerate, startMoods, tickMoods };
 })();
 // src/golems/attacks.js
-const __m263 = (() => {
-const { addMood } = __m260;
-const { AGGRESSION } = __m262;
+const __m264 = (() => {
+const { addMood } = __m261;
+const { AGGRESSION } = __m263;
 const { BODY_GRAINS, cracked } = __m100;
-const { SOIL, ICE } = __m256;
-const { DEAD, CHALK } = __m261;
-const { GOLEM_H } = __m255;
+const { SOIL, ICE } = __m257;
+const { DEAD, CHALK } = __m262;
+const { GOLEM_H } = __m256;
 const { css } = __m56;
 function foeOf(a, env, reach) {
 let best = null, bd = reach;
@@ -60656,9 +60702,9 @@ if (s.kind === 'ice') { ctx.fillStyle = '#e8f6ff'; ctx.fillRect(x - Math.sign(s.
 return { foeOf, aggress, throwAt, stepShots, drawShots, AGGRESSION };
 })();
 // src/golems/building.js
-const __m264 = (() => {
-const { SOIL, SPOILED, BUILT_WALL, BUILT_ROOF, AIR, darken } = __m256;
-const { GOLEM_W, GOLEM_H } = __m255;
+const __m265 = (() => {
+const { SOIL, SPOILED, BUILT_WALL, BUILT_ROOF, AIR, darken } = __m257;
+const { GOLEM_W, GOLEM_H } = __m256;
 const { Rng, hashString } = __m3;
 const RUIN = 0.35;
 function hutShape(h) {
@@ -60872,11 +60918,11 @@ t.touch(yy);
 return { RUIN, hutShape, hutCells, hutStanding, planHut, tickBuild, shadeHut };
 })();
 // src/golems/burst.js
-const __m265 = (() => {
-const { addMood, fxColour, fxPacked } = __m260;
-const { golemSprite, GOLEM_H } = __m255;
-const { SOIL, SPOILED } = __m256;
-const { DEAD } = __m261;
+const __m266 = (() => {
+const { addMood, fxColour, fxPacked } = __m261;
+const { golemSprite, GOLEM_H } = __m256;
+const { SOIL, SPOILED } = __m257;
+const { DEAD } = __m262;
 const { mix } = __m56;
 function explode(a, key, s, env) {
 if (a.gone) return;
@@ -60965,18 +61011,18 @@ t.paint(x, y, R * 0.7, (k, cx, cy) => (t.mat[k] === SOIL && (!t.solid(cx, cy - 1
 return { explode };
 })();
 // src/golems/actor.js
-const __m259 = (() => {
+const __m260 = (() => {
 const { EFFECT_BY_KEY, EFFECT_INDEX } = __m11;
 const { CONVERGENCE_BY_KEY } = __m15;
 const { drawConvergence } = __m168;
-const { golemSprite, GOLEM_H, GOLEM_W } = __m255;
+const { golemSprite, GOLEM_H, GOLEM_W } = __m256;
 const { wornShare, sizeOf, lifeOf, lifeColour, cracked, BODY_GRAINS, MAX_MASS } = __m100;
-const { startMoods, tickMoods, fxColour, fxPacked, degenerate } = __m260;
-const { aggress } = __m263;
-const { aggressive, aggroAt } = __m262;
-const { tickBuild } = __m264;
-const { gaitOf, animated } = __m257;
-const { explode } = __m265;
+const { startMoods, tickMoods, fxColour, fxPacked, degenerate } = __m261;
+const { aggress } = __m264;
+const { aggressive, aggroAt } = __m263;
+const { tickBuild } = __m265;
+const { gaitOf, animated } = __m258;
+const { explode } = __m266;
 const { mix, css } = __m56;
 const { hashString } = __m3;
 const REACT_T = 4.4;
@@ -61387,7 +61433,7 @@ return `${f.legs || ''}${f.arms || ''}${f.head || ''}${(f.sx ?? 1).toFixed(2)}${
 return { REACT_T, GolemActor };
 })();
 // src/golems/stickers.js
-const __m267 = (() => {
+const __m268 = (() => {
 const STICKERS = {
 vitality: ['.##.##.', '#+##+##', '#######', '#######', '.#####.', '..###..', '...#...'],
 strength: ['.###...', '#+#+##.', '#######', '#+#####', '.######', '..####.', '..###..'],
@@ -61436,9 +61482,9 @@ return g[0].length;
 return { STICKERS, EXTRA_GLYPHS, drawSticker };
 })();
 // src/golems/fx.js
-const __m266 = (() => {
-const { glyph: fontGlyph } = __m206;
-const { drawSticker, EXTRA_GLYPHS } = __m267;
+const __m267 = (() => {
+const { glyph: fontGlyph } = __m207;
+const { drawSticker, EXTRA_GLYPHS } = __m268;
 const glyph = (ch) => /** @type {any} */ (EXTRA_GLYPHS)[ch] || fontGlyph(ch);
 const SHAPES = {
 dot: [[0, 0]],
@@ -61537,9 +61583,9 @@ x += g[0].length + 1;
 return { Fx };
 })();
 // src/golems/contact.js
-const __m268 = (() => {
-const { addMood } = __m260;
-const { aggressive } = __m262;
+const __m269 = (() => {
+const { addMood } = __m261;
+const { aggressive } = __m263;
 const { BODY_GRAINS, cracked } = __m100;
 const MERGE_BASE = 0.2, MERGE_PER = 1.3;
 const massOf = (a) => a.g.mass ?? BODY_GRAINS;
@@ -61611,7 +61657,7 @@ b.air = true;
 return { MERGE_BASE, contacts, MERGE_PER };
 })();
 // src/golems/puddles.js
-const __m269 = (() => {
+const __m270 = (() => {
 const { EFFECT_KEYS, NE, effectPercent } = __m11;
 const PUDDLE_LIFE = 90;
 const SOAK_RATE = 2.5;
@@ -61706,17 +61752,17 @@ ctx.globalAlpha = 1;
 return { PUDDLE_LIFE, SOAK_RATE, TRIAL_ML, REST, signsOf, addToPuddle, stepPuddles, drawPuddles, READ_ML };
 })();
 // src/golems/ground.js
-const __m258 = (() => {
+const __m259 = (() => {
 const { Rng, hashString } = __m3;
-const { GroundPainter, sampleBody } = __m255;
-const { GolemActor } = __m259;
-const { Fx } = __m266;
+const { GroundPainter, sampleBody } = __m256;
+const { GolemActor } = __m260;
+const { Fx } = __m267;
 const { makeGolem, risings, mergeGolems, BODY_GRAINS } = __m100;
-const { Matter } = __m261;
-const { contacts } = __m268;
-const { stepShots, drawShots } = __m263;
-const { stepPuddles, drawPuddles } = __m269;
-const { planHut, hutStanding, shadeHut, RUIN } = __m264;
+const { Matter } = __m262;
+const { contacts } = __m269;
+const { stepShots, drawShots } = __m264;
+const { stepPuddles, drawPuddles } = __m270;
+const { planHut, hutStanding, shadeHut, RUIN } = __m265;
 const CATCH_UP = 4 * 3600;
 class GolemGround {
 constructor(o) {
@@ -61937,10 +61983,10 @@ this.dirty = false;
 return { GolemGround };
 })();
 // src/golems/dosing.js
-const __m270 = (() => {
+const __m271 = (() => {
 const { toast } = __m79;
 const { EFFECT_BY_KEY } = __m11;
-const { addToPuddle } = __m269;
+const { addToPuddle } = __m270;
 const { audio } = __m82;
 function doseGolem(lab, a, ground, where) {
 const view = /** @type {any} */ (lab.views.trials);
@@ -62075,20 +62121,20 @@ audio.play('toll');
 return { doseGolem, groundEvent, brushWidth, PotionRain, soakTrial };
 })();
 // src/golems/wild-layer.js
-const __m254 = (() => {
+const __m255 = (() => {
 const { h, btn, clear, toast } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
-const { sceneOf } = __m218;
-const { materialScene } = __m240;
+const { sceneOf } = __m219;
+const { materialScene } = __m241;
 const { BIOME_BY_ID } = __m30;
 const { DOSES } = __m78;
-const { wildTerrain } = __m255;
-const { GolemGround } = __m258;
+const { wildTerrain } = __m256;
+const { GolemGround } = __m259;
 const { wildGround, addSoil, soilOf, BAG_MAX } = __m99;
 const { WILD_CAP, WILD_EVERY } = __m100;
-const { doseGolem, groundEvent } = __m270;
-const { SOIL, SPOILED } = __m256;
+const { doseGolem, groundEvent } = __m271;
+const { SOIL, SPOILED } = __m257;
 const TOPSOIL = 14;
 const BAND = 8;
 const BLIGHT = 0.5;
@@ -62287,12 +62333,12 @@ if (this.ground && (this.ground.dirty || this.ground.saved.grid === null)) this.
 return { BLIGHT, golemDesc, WildGolemLayer };
 })();
 // src/ui/views/wilds.js
-const __m215 = (() => {
+const __m216 = (() => {
 const { effectReading } = __m142;
-const { UpscaledCanvas } = __m216;
+const { UpscaledCanvas } = __m217;
 const { BIOME_BY_ID } = __m30;
 const { biomeRep } = __m65;
-const { CREATURE_NAMES, rarityTag } = __m190;
+const { CREATURE_NAMES, rarityTag } = __m191;
 const { h, btn, clear, toast, keepScroll, confirmDialog } = __m79;
 const { icon, ICONS } = __m80;
 const { audio } = __m82;
@@ -62300,24 +62346,24 @@ const { hourAt } = __m102;
 const { REGIONS, REGIONS_LISTED, depositStatus, formatWait, gatherPlan, harvestable, dayPart, weatherOn, moistureEnv, DAY_PART_NAME, DAY_PART_HINT, runeCaches: runeCachesOf } = __m101;
 const { equipmentById } = __m66;
 const { RANKS } = __m66;
-const { requestScene } = __m217;
-const { hasScene } = __m218;
-const { sceneCanvas, sceneFrame, sceneCutout, sceneGlow, lavaLayer, animateRegion, PlantGround, hitPlant, windAt, sceneTouch, crosses, forgetSceneCanvases, SCENE_W, SCENE_H } = __m245;
-const { Ragdoll } = __m246;
-const { exoticPush, exoticStep, exoticDraw, isleAt, isleShift } = __m247;
-const { sceneOf } = __m218;
-const { materialScene, skyMaskOf } = __m240;
-const { gradeNow, gradeCanvas, skyLayer } = __m248;
-const { NightLamps, lampAt, drawLampPosts } = __m249;
+const { requestScene } = __m218;
+const { hasScene } = __m219;
+const { sceneCanvas, sceneFrame, sceneCutout, sceneGlow, lavaLayer, animateRegion, PlantGround, hitPlant, windAt, sceneTouch, crosses, forgetSceneCanvases, SCENE_W, SCENE_H } = __m246;
+const { Ragdoll } = __m247;
+const { exoticPush, exoticStep, exoticDraw, isleAt, isleShift } = __m248;
+const { sceneOf } = __m219;
+const { materialScene, skyMaskOf } = __m241;
+const { gradeNow, gradeCanvas, skyLayer } = __m249;
+const { NightLamps, lampAt, drawLampPosts } = __m250;
 const { softDisc } = __m152;
 const { plantCanvas, plantFrameOf, plantGlow, emitColour, silhouetteOf, ingredientSprite, speciesOf, mountsOf, variantOf, MIN_HIT } = __m173;
 const { EFFECT_BY_KEY } = __m11;
 const { hashString, Rng } = __m3;
 const { Warren, warrenSpots, BLOOD, WILD_HP, WILD_SCALE, BLEED_OUT } = __m125;
-const { drawRabbit, rabbitSpriteKey, animLength, RABBIT_W, RABBIT_H } = __m250;
+const { drawRabbit, rabbitSpriteKey, animLength, RABBIT_W, RABBIT_H } = __m251;
 const { defaultSnap, penHasRoom, PEN_MAX } = __m68;
 const { speciesDef, nativeEffect } = __m70;
-const { WildGolemLayer, golemDesc } = __m254;
+const { WildGolemLayer, golemDesc } = __m255;
 const PLANT_SLOP = 10;
 const SHADOW = { forest: 'rgba(8,16,10,0.32)', netherwood: 'rgba(6,4,16,0.4)', meadow: 'rgba(24,30,10,0.26)', river: 'rgba(4,14,16,0.34)', quarry: 'rgba(26,18,10,0.3)', moonfen: 'rgba(2,6,18,0.42)', crags: 'rgba(30,6,4,0.4)', skyshard: 'rgba(20,40,70,0.26)', morphgrove: 'rgba(30,8,30,0.34)', veilhollow: 'rgba(10,10,20,0.38)', ghostglass: 'rgba(2,10,24,0.42)', chronoglass: 'rgba(40,20,10,0.32)', steppe: 'rgba(16,30,36,0.26)', springs: 'rgba(30,30,8,0.3)', barrows: 'rgba(10,4,16,0.4)' };
 function litSprite(d, light) {
@@ -63865,14 +63911,14 @@ this.grow();
 return { WildsView };
 })();
 // src/visual/env/shop-backdrop.js
-const __m273 = (() => {
+const __m274 = (() => {
 const { Pixels } = __m50;
-const { Canvas, SCENE_W, SCENE_H } = __m219;
-const { paintForestDistance } = __m232;
-const { finish } = __m220;
-const { grade } = __m225;
+const { Canvas, SCENE_W, SCENE_H } = __m220;
+const { paintForestDistance } = __m233;
+const { finish } = __m221;
+const { grade } = __m226;
 const { hashString } = __m3;
-const { wildBackdropOf } = __m240;
+const { wildBackdropOf } = __m241;
 const SHOP_WILDS = 'forest';
 const classicBackdrops = new Map();
 function forestBackdrop(seed, style) {
@@ -63909,7 +63955,7 @@ return { pix, sky: { mask, horizon: (horizon + 1) / h } };
 return { SHOP_WILDS, shopScenery };
 })();
 // src/rendering/pen-anim.js
-const __m274 = (() => {
+const __m275 = (() => {
 const { softLight } = __m152;
 function hash(a, b = 0) {
 let n = Math.imul(a | 0, 0x27d4eb2d) ^ Math.imul(b | 0, 0x165667b1);
@@ -64025,7 +64071,7 @@ if (f) f(ctx, a, t);
 return { drawPenAnim };
 })();
 // src/art/scene-paint.js
-const __m277 = (() => {
+const __m278 = (() => {
 const GARDEN_META = {
 w: 227, h: 153, horizon: 36, rows: [74, 103, 132], cols: [35.5, 74.5, 114.5, 153.5, 192],
 lamps: [[8, 112, 6, 69, 5, 7], [217, 112, 215, 69, 5, 7], [39, 50, 37, 38, 5, 6], [219, 58, 217, 45, 4, 5]],
@@ -64039,10 +64085,10 @@ lamps: [[37, 80, 36, 57, 3, 5], [91, 80, 89, 56, 4, 5], [142, 76, 140, 49, 5, 5]
 return { GARDEN_META, SANCTUARY_META };
 })();
 // src/art/redraw/sanctuary.js
-const __m278 = (() => {
+const __m279 = (() => {
 const { art, rnd, hex } = __m56;
-const { REFERENCES } = __m244;
-const { INK, layer, outline, bands, clouds, range, conifer, bayer } = __m243;
+const { REFERENCES } = __m245;
+const { INK, layer, outline, bands, clouds, range, conifer, bayer } = __m244;
 const { TIMBER, STONE, CREAM, WINDOW, RED, GREEN, masonry } = __m164;
 const T = Object.fromEntries(['night', 'bark', 'umber', 'stone', 'blue', 'haze', 'ash', 'mist', 'fog', 'sky'].map((n, i) => [n, hex(REFERENCES.R5.tones[i])]));
 const G = { white: hex(REFERENCES.R5.glow[0]), ice: hex(REFERENCES.R5.glow[1]), gold: hex(REFERENCES.R5.glow[2]) };
@@ -64166,13 +64212,13 @@ return { art: a, mask };
 return { SANCTUARY_COLOURS, paintSanctuary };
 })();
 // src/art/redraw/garden.js
-const __m279 = (() => {
+const __m280 = (() => {
 const { art, rnd, hex } = __m56;
 const { Rng } = __m3;
-const { tree } = __m228;
-const { Canvas } = __m219;
-const { REFERENCES } = __m244;
-const { INK, layer, outline, bands, clouds, range, conifer, tiledHouse } = __m243;
+const { tree } = __m229;
+const { Canvas } = __m220;
+const { REFERENCES } = __m245;
+const { INK, layer, outline, bands, clouds, range, conifer, tiledHouse } = __m244;
 const { TIMBER, STONE, CREAM, WINDOW, RED, GREEN, WATER_BLUE, masonry } = __m164;
 const T = Object.fromEntries(['bark', 'umber', 'brick', 'olive', 'teal', 'leaf', 'tan', 'straw', 'wheat', 'pale'].map((n, i) => [n, hex(REFERENCES.R10.tones[i])]));
 const G = { gold: hex(REFERENCES.R10.glow[0]), white: hex(REFERENCES.R10.glow[1]), lime: hex(REFERENCES.R10.glow[2]) };
@@ -64271,10 +64317,10 @@ return { art: a, inner };
 return { GARDEN_COLOURS, paintGarden, BED_KINDS, paintBed };
 })();
 // src/art/scene-painting.js
-const __m276 = (() => {
-const { GARDEN_META, SANCTUARY_META } = __m277;
-const { paintSanctuary } = __m278;
-const { paintGarden, paintBed } = __m279;
+const __m277 = (() => {
+const { GARDEN_META, SANCTUARY_META } = __m278;
+const { paintSanctuary } = __m279;
+const { paintGarden, paintBed } = __m280;
 const cache = new Map();
 function paintingOf(id) {
 let p = cache.get(id);
@@ -64292,8 +64338,8 @@ function bedInner(kind) { return bedOf(kind).inner; }
 return { paintingOf, paintedBed, bedInner };
 })();
 // src/visual/env/sanctuary.js
-const __m275 = (() => {
-const { paintingOf } = __m276;
+const __m276 = (() => {
+const { paintingOf } = __m277;
 const P = paintingOf('sanctuary');
 const SANCTUARY_W = P.w;
 const SANCTUARY_H = P.h;
@@ -64320,12 +64366,12 @@ return pen;
 return { SANCTUARY_W, SANCTUARY_H, sanctuaryOf };
 })();
 // src/visual/env/pens.js
-const __m282 = (() => {
-const { Canvas } = __m219;
-const { col, silhouette, treeShape } = __m221;
-const { finish } = __m220;
-const { grade } = __m225;
-const { cobble } = __m222;
+const __m283 = (() => {
+const { Canvas } = __m220;
+const { col, silhouette, treeShape } = __m222;
+const { finish } = __m221;
+const { grade } = __m226;
+const { cobble } = __m223;
 const { fbm1, fbm2, hash2, noise2 } = __m51;
 const { mixPacked } = __m33;
 const { Rng, hashString } = __m3;
@@ -65759,14 +65805,14 @@ return p;
 return { PEN_W, PEN_H, BACK, GROUND_Y0, PENS_VERSION, PEN_KINDS, penTitle, penOf };
 })();
 // src/rendering/hutch-scene.js
-const __m281 = (() => {
-const { drawLampPosts } = __m249;
+const __m282 = (() => {
+const { drawLampPosts } = __m250;
 const { Rng, hashString } = __m3;
 const { PAL, makeCanvas } = __m146;
-const { drawRabbit, rabbitAnchors, rabbitLevels, rabbitPace, RABBIT_W } = __m250;
+const { drawRabbit, rabbitAnchors, rabbitLevels, rabbitPace, RABBIT_W } = __m251;
 const { kindOf, bodyOf } = __m70;
-const { penOf } = __m282;
-const { drawPenAnim } = __m274;
+const { penOf } = __m283;
+const { drawPenAnim } = __m275;
 const WALKERS = { cat: 12, salamander: 5, deer: 10, badger: 8, dove: 8, fox: 14, snail: 1.5, rat: 16 };
 const HUTCH_W = 224;
 const HUTCH_H = 92;
@@ -66204,8 +66250,8 @@ ctx.drawImage(this.bg, 0, 0);
 return { HUTCH_W, HUTCH_H, HUTCH_BODIES, penFor, paintHutch, paintHutchFront, onGround, HutchScene };
 })();
 // src/art/scene-motion.js
-const __m283 = (() => {
-const { paintingOf } = __m276;
+const __m284 = (() => {
+const { paintingOf } = __m277;
 const SCENE_MOTION = {
 sanctuary: { clouds: 1.1, ripples: [{ x0: 145, y0: 63, x1: 212, y1: 114 }] },
 garden: { clouds: 0.9 },
@@ -66365,10 +66411,10 @@ ctx.imageSmoothingEnabled = smooth;
 return { SCENE_MOTION, prepareMotion, animate, SceneMotion };
 })();
 // src/rendering/sanctuary-scene.js
-const __m280 = (() => {
-const { HutchScene } = __m281;
-const { sanctuaryOf } = __m275;
-const { SceneMotion } = __m283;
+const __m281 = (() => {
+const { HutchScene } = __m282;
+const { sanctuaryOf } = __m276;
+const { SceneMotion } = __m284;
 class SanctuaryScene extends HutchScene {
 constructor(seed) {
 const sanctuary = sanctuaryOf(seed);
@@ -66390,22 +66436,22 @@ this.motion.draw(ctx, t);
 return { SanctuaryScene };
 })();
 // src/ui/views/hutch.js
-const __m272 = (() => {
+const __m273 = (() => {
 const { TRANSMUTATOR_ID, chimeraRecipe } = __m95;
-const { gradeNow, gradeCanvas, drawSky } = __m248;
-const { SHOP_WILDS } = __m273;
-const { drawPenAnim } = __m274;
-const { NightLamps } = __m249;
-const { SANCTUARY_W: HUTCH_W, SANCTUARY_H: HUTCH_H } = __m275;
+const { gradeNow, gradeCanvas, drawSky } = __m249;
+const { SHOP_WILDS } = __m274;
+const { drawPenAnim } = __m275;
+const { NightLamps } = __m250;
+const { SANCTUARY_W: HUTCH_W, SANCTUARY_H: HUTCH_H } = __m276;
 const { readingSteadiness } = __m78;
 const { kindDef, nativeEffect, homeOf, speciesDef } = __m70;
 const { BIOME_BY_ID } = __m30;
 const { h, btn, clear, toast, modal, confirmDialog, keepScroll } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
-const { drawRabbit, RABBIT_W, RABBIT_H } = __m250;
-const { SanctuaryScene } = __m280;
-const { UpscaledCanvas } = __m216;
+const { drawRabbit, RABBIT_W, RABBIT_H } = __m251;
+const { SanctuaryScene } = __m281;
+const { UpscaledCanvas } = __m217;
 const { EFFECT_BY_KEY } = __m11;
 const { livingRabbits, bodies, rabbitSnap, rabbitCondition, stageOf, findRabbit, colonyDay, maxHealthOf, degenOf, isFeral, RABBIT_MARKS, LETHAL, TRAIT_WORDS, LOVE_MATE, BURNS } = __m68;
 const { PURGE_BREW_TIME, PURGE_BREW_COST } = __m89;
@@ -66845,7 +66891,7 @@ if (this.crisp) this.crisp.present();
 return { CHANNELS, HutchPanel };
 })();
 // src/ui/views/trials.js
-const __m271 = (() => {
+const __m272 = (() => {
 const { displayEvidence, effectReading } = __m142;
 const { h, btn, clear, toast, roomHead, confirmDialog } = __m79;
 const { icon } = __m80;
@@ -66860,9 +66906,9 @@ const { shortName } = __m59;
 const LEVEL_SHORT = { preliminary: '1 reading', repeated: 'repeated', corroborated: 'corroborated', certified: 'certified' };
 const { CONVERGENCE_BY_KEY } = __m15;
 const { drawConvergence } = __m168;
-const { drawRabbit } = __m250;
+const { drawRabbit } = __m251;
 const { focusRabbit, findRabbit, rabbitSnap, decodeSnap, lookFromSeed, RABBIT_MARKS, AGGRO } = __m68;
-const { HutchPanel } = __m272;
+const { HutchPanel } = __m273;
 const AGGRO_WARN = 40;
 const REPLAY_T = 3.2;
 class TrialsView {
@@ -67345,21 +67391,68 @@ if (fx) drawConvergence(ctx, fx.index, ctx.canvas.width * (0.35 + i * 0.075), ct
 }
 return { TrialsView, EFFECTS, EFFECT_INDEX };
 })();
+// src/golems/soil-stream.js
+const __m286 = (() => {
+const GRAVITY = 200;
+class SoilStream {
+constructor() {
+this.grains = [];
+}
+emit(x, y, n, width = 5) {
+for (let i = 0; i < n; i++) this.grains.push({ x: x + (Math.random() - 0.5) * width, y: Math.max(0, y - 4 - Math.random() * 4), vx: (Math.random() - 0.5) * 6, vy: 20 + Math.random() * 20 });
+}
+step(dt, t) {
+let back = 0;
+if (!this.grains.length) return back;
+const keep = [];
+for (const d of this.grains) {
+d.vy += GRAVITY * dt;
+const steps = Math.max(1, Math.ceil(d.vy * dt));
+let landed = false;
+for (let i = 0; i < steps && !landed; i++) {
+const px = d.x, py = d.y;
+d.y += (d.vy * dt) / steps; d.x += (d.vx * dt) / steps;
+const x = Math.round(d.x), y = Math.round(d.y);
+if (x < 0 || x >= t.w) { back++; landed = true; break; }
+if (y >= t.h - 1 || t.solid(x, y)) {
+const ok = t.pour(x, Math.min(t.h - 1, Math.round(py)), {}) || t.pour(Math.round(px), Math.round(py) - 1, {});
+if (!ok) back++;
+landed = true;
+}
+}
+if (!landed) keep.push(d);
+}
+this.grains = keep;
+return back;
+}
+draw(ctx, colour) {
+ctx.fillStyle = colour;
+for (const d of this.grains) ctx.fillRect(Math.round(d.x), Math.round(d.y) - 1, 1, 2);
+}
+get length() { return this.grains.length; }
+}
+function soilCss(t) {
+const c = t.pal.soil[2] ?? 0xff406080;
+return `rgb(${c & 255},${(c >>> 8) & 255},${(c >>> 16) & 255})`;
+}
+return { SoilStream, soilCss };
+})();
 // src/golems/trials-room.js
-const __m284 = (() => {
+const __m285 = (() => {
 const { h, btn, clear, toast, confirmDialog, keepScroll } = __m79;
 const { DOSES } = __m78;
 const { icon } = __m80;
 const { audio } = __m82;
-const { TrialsView } = __m271;
+const { TrialsView } = __m272;
 const { BIOMES_LISTED, BIOME_BY_ID } = __m30;
 const { EFFECT_BY_KEY } = __m11;
-const { tankTerrain, TANK_W, TANK_H } = __m255;
-const { GolemGround } = __m258;
+const { tankTerrain, TANK_W, TANK_H } = __m256;
+const { GolemGround } = __m259;
 const { TANK_CAP, TANK_EVERY, FULL_SOIL, lifeOf, lifeColour } = __m100;
 const { soilOf, takeSoil, addSoil, canBuyTank, buyTank, BAG_MAX, TANK_REP } = __m99;
-const { doseGolem, groundEvent, PotionRain, brushWidth } = __m270;
-const { SOIL } = __m256;
+const { doseGolem, groundEvent, PotionRain, brushWidth } = __m271;
+const { SOIL } = __m257;
+const { SoilStream, soilCss } = __m286;
 const POUR_RATE = 220, SCOOP = 4;
 class GolemTrialsView extends TrialsView {
 constructor(lab) {
@@ -67445,6 +67538,7 @@ get gw() { return /** @type {import('./world.js').GolemWorld} */ (this.st.golem)
 biomes() {
 return BIOMES_LISTED.filter((b) => this.st.biomeOpen(b.id)).map((b) => b.id);
 }
+stream(g) { return g.soilStream || (g.soilStream = new SoilStream()); }
 current() {
 const tank = this.gw.tanks[this.biome];
 if (!tank) return null;
@@ -67613,18 +67707,20 @@ d.acc += dt * POUR_RATE;
 let n = Math.floor(d.acc);
 d.acc -= n;
 n = takeSoil(this.gw, this.biome, n);
-let back = 0;
-for (let i = 0; i < n; i++) if (!g.t.pour(Math.round(d.x + (Math.random() - 0.5) * 5), 1)) back++;
-if (back) addSoil(this.gw, this.biome, back);
+this.stream(g).emit(d.x, d.y, n);
 if (!soilOf(this.gw, this.biome)) { this.drag = null; toast('The sack is empty', `Dig more ${BIOME_BY_ID[this.biome].name} soil in the Wilds.`, 'satchel'); this.flush(); }
 if ((this._sk = (this._sk || 0) + dt) > 0.25) { this._sk = 0; this.updateSack(); }
 g.dirty = true;
 }
 const n = g.actors.length;
+const st = this.stream(g), back = st.step(dt, g.t);
+if (back) addSoil(this.gw, this.biome, back);
+if (st.length) g.dirty = true;
 g.step(dt);
 const ctx = this.ctx;
 g.drawGround(ctx);
 g.draw(ctx);
+st.draw(ctx, soilCss(g.t));
 if (d && this.tool === 'dose' && this.how === 'rain') {
 const w = brushWidth(this.lab.trialDose), x0 = Math.round(d.x - w / 2), y = Math.round(d.y) - 6;
 ctx.fillStyle = 'rgba(255,240,200,0.7)';
@@ -67688,7 +67784,7 @@ ctx.fillRect(2, 0, TANK_W - 4, 1);
 return { GolemTrialsView };
 })();
 // src/ui/stabilizer.js
-const __m286 = (() => {
+const __m288 = (() => {
 const { h, btn, toast } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
@@ -67730,7 +67826,7 @@ return box;
 return { stabilityText, stabilizerBlock };
 })();
 // src/art/cellar-instruments.js
-const __m287 = (() => {
+const __m289 = (() => {
 const { P } = __m56;
 const W = 320;
 let H = 200, FLOOR = 166;
@@ -68353,21 +68449,21 @@ fill(ctx, cx - 2, cy + 4, 4, 7, P.ink[0]);
 return { W, H, UNDER, cssOf, DOME, DRUM, CABINET, setHeight, paintFloor, agingBays, T_MIN, drawAging, drawSimmer, pedestals, drawStabilizer, hole, drawTransducer, drawScroll, drawLocked, FLOOR, T_MAX };
 })();
 // src/ui/views/cellar.js
-const __m285 = (() => {
+const __m287 = (() => {
 const { h, btn, clear, toast, confirmDialog, roomHead, coins } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
 const { PC, hex, css } = __m56;
-const { stamp, textWidth } = __m206;
+const { stamp, textWidth } = __m207;
 const { tr } = __m182;
-const { agingBlock, loadCharge } = __m201;
+const { agingBlock, loadCharge } = __m202;
 const { potionNet, vesselReport } = __m130;
-const { stabilizerBlock } = __m286;
+const { stabilizerBlock } = __m288;
 const { STABLE_DAYS } = __m78;
 const { formulaNeeds, formulaPrice, TRANSDUCE_FEE, COPY_FEE, FORMULA_LIMIT } = __m134;
 const { equipmentById } = __m66;
-const trade = __m196;
-const art = __m287;
+const trade = __m197;
+const art = __m289;
 const CELLAR_W = art.W;
 const SHELF_X0 = 22, SHELF_DX = 22, SHELF_N = 13;
 const shelfY = () => art.H - 10;
@@ -68886,7 +68982,7 @@ stamp(/** @type {any} */ ({ set: (/** @type {number} */ x, /** @type {number} */
 return { CELLAR_W, INSTRUMENTS, CellarView };
 })();
 // src/ui/views/garden.js
-const __m288 = (() => {
+const __m290 = (() => {
 const { h, btn, clear, toast, roomHead, keepScroll } = __m79;
 const { icon } = __m80;
 const { audio } = __m82;
@@ -68897,17 +68993,18 @@ const { RARITY } = __m29;
 const { BIOMES_LISTED, BIOME_BY_ID } = __m30;
 const { EFFECT_BY_KEY } = __m11;
 const { plantFrameOf, plantCanvas } = __m173;
-const { Ragdoll } = __m246;
-const { crosses } = __m245;
-const { WildsView } = __m215;
+const { Ragdoll } = __m247;
+const { crosses } = __m246;
+const { WildsView } = __m216;
 const { atlasFrame, seedAsset, cropFrame } = __m54;
 const { formatWait } = __m101;
-const { rarityTag } = __m190;
-const { Terrain, AIR, SOIL, ROCK } = __m256;
-const { GroundPainter, soilPalette } = __m255;
-const { Fx } = __m266;
+const { rarityTag } = __m191;
+const { Terrain, AIR, SOIL, ROCK } = __m257;
+const { GroundPainter, soilPalette } = __m256;
+const { Fx } = __m267;
+const { SoilStream, soilCss } = __m286;
 const { soilOf, takeSoil, addSoil, createGolemWorld } = __m99;
-const { paintDistance } = __m242;
+const { paintDistance } = __m243;
 const { hashString } = __m3;
 const { rnd, mix } = __m56;
 const POUR_RATE = 220, SCOOP = 4, SEED_RATE = 3.5, RAIN_RATE = 55;
@@ -69058,7 +69155,7 @@ g = undefined;
 if (!g) {
 const t = gardenTerrain(biome, `${this.st.seed}:garden:${biome}`, bed.tiers);
 if (bed.grid && bed.grid.lay === LAYOUT) t.decode(bed.grid);
-g = { t, painter: null, tiers: bed.tiers, dirty: false };
+g = { t, painter: null, tiers: bed.tiers, dirty: false, stream: new SoilStream() };
 this.grounds.set(biome, g);
 if (this.placeCrops(biome, g)) g.dirty = true;
 }
@@ -69505,9 +69602,7 @@ d.acc += dt * POUR_RATE;
 let n = Math.floor(d.acc);
 d.acc -= n;
 n = takeSoil(this.gw, this.biome, n);
-let back = 0;
-for (let i = 0; i < n; i++) if (!g.t.pour(Math.round(d.x + (Math.random() - 0.5) * 5), 1)) back++;
-if (back) addSoil(this.gw, this.biome, back);
+g.stream.emit(d.x, d.y, n);
 if (n) g.dirty = true;
 if (!soilOf(this.gw, this.biome)) { this.endGesture(); toast('The sack is empty', `Dig more ${BIOME_BY_ID[this.biome].name} soil in its Wilds.`, 'satchel'); }
 if ((this._sk = (this._sk || 0) + dt) > 0.25) { this._sk = 0; this.refreshTools(); }
@@ -69523,6 +69618,9 @@ d.acc += dt * RAIN_RATE;
 for (; d.acc >= 1; d.acc--) this.drops.push({ x: d.x + (Math.random() - 0.5) * 7, y: Math.max(0, d.y - 3 - Math.random() * 3), vx: (Math.random() - 0.5) * 6, vy: 25 + Math.random() * 20 });
 }
 const t = g.t;
+const back = g.stream.step(dt, t);
+if (back) addSoil(this.gw, this.biome, back);
+if (g.stream.length) g.dirty = true;
 t.step();
 if (t.moving > 0) { t.step(); g.dirty = true; }
 let lost = 0;
@@ -69745,6 +69843,7 @@ ctx.globalAlpha = 1;
 }
 tankGlass(ctx);
 if (bed.grade >= 2) runes(ctx, this.t);
+g.stream.draw(ctx, soilCss(t));
 for (const s of this.seedsFalling) s.doll.draw(ctx, s.sp.cv);
 ctx.fillStyle = 'rgba(150,200,255,0.9)';
 for (const d of this.drops) ctx.fillRect(Math.round(d.x), Math.round(d.y) - 1, 1, 2);
@@ -69790,7 +69889,7 @@ ctx.fillRect(x + 1, y, 1, 5); ctx.fillRect(x, y + 1, 3, 1); ctx.fillRect(x, y + 
 return { gardenTerrain, GardenView, materialIdOf, RARITY, seedId, icon, mix };
 })();
 // src/ui/views/book.js
-const __m289 = (() => {
+const __m291 = (() => {
 const { effectReading } = __m142;
 const { WORKSHOP_JOBS, WORKSHOP_GRANTS } = __m2;
 const { RANKS, EQUIPMENT } = __m66;
@@ -69809,7 +69908,7 @@ const { SUBJECT_BY_ID } = __m78;
 const { EFFECTS, EFFECT_BY_KEY, ELEMENTARY_KEYS } = __m11;
 const { rgbToHex } = __m5;
 const { renderGuide } = __m185;
-const { renderTraining } = __m198;
+const { renderTraining } = __m199;
 const TABS = [
 ['training', 'Training', 'bulb'], ['recipes', 'Formulas', 'book'], ['trials', 'Trials', 'dropper'], ['neutralization', 'Neutralization', 'scales'], ['convergences', 'Convergences', 'star'], ['ingredients', 'Ingredients', 'leaf'],
 ['journal', 'Journal', 'scroll'], ['achievements', 'Awards', 'trophy'], ['history', 'Sales', 'coin'], ['guide', 'Guide', 'help'],
@@ -70062,19 +70161,19 @@ const { fitPurse, watchPurse } = __m180;
 const { icon } = __m80;
 const { audio } = __m82;
 const panels = __m181;
-const trade = __m196;
-const { HintDock } = __m197;
-const { LessonCoach } = __m198;
-const { InventoryDrawer } = __m199;
-const { effectStripe } = __m193;
+const trade = __m197;
+const { HintDock } = __m198;
+const { LessonCoach } = __m199;
+const { InventoryDrawer } = __m200;
+const { effectStripe } = __m194;
 const { benchIds, setOnBench, solventsFirst } = __m124;
-const { CounterView } = __m200;
-const { WildsView } = __m215;
-const { TrialsView } = __m271;
-const { GolemTrialsView } = __m284;
-const { CellarView } = __m285;
-const { GardenView } = __m288;
-const { BookView } = __m289;
+const { CounterView } = __m201;
+const { WildsView } = __m216;
+const { TrialsView } = __m272;
+const { GolemTrialsView } = __m285;
+const { CellarView } = __m287;
+const { GardenView } = __m290;
+const { BookView } = __m291;
 const { shortName } = __m59;
 const REQ_ICON = { temperature: 'thermo', quantity: 'flask', purity: 'pure' };
 const ORDER_STEPS = [
@@ -72761,7 +72860,7 @@ void dominantEffect;
 return { ORDER_STEPS, VIEWS, LabScreen, sliderToSetting, settingToSlider };
 })();
 // src/game/showcase.js
-const __m291 = (() => {
+const __m293 = (() => {
 const { trainingOf } = __m187;
 const { EQUIPMENT, RANKS, isCarried, CARRIED_EQUIPMENT, SHOP_ITEMS } = __m66;
 const { BIOMES } = __m30;
@@ -73097,13 +73196,13 @@ st.closeShop();
 return { SHOWCASE_COINS, SHOWCASE_REPUTATION, SHOWCASE_MARKET_DAYS, unlockShowcaseConvergences, prepareShowcase, SHOWCASE_PLAYED_DAYS, stageLateGame };
 })();
 // src/golems/mode.js
-const __m290 = (() => {
+const __m292 = (() => {
 const { GameState } = __m89;
 const { hasSave, moveSave, KEYS } = __m137;
-const { prepareShowcase } = __m291;
+const { prepareShowcase } = __m293;
 const { BIOMES } = __m30;
 const { createGolemWorld, BAG_MAX } = __m99;
-const { tankTerrain } = __m255;
+const { tankTerrain } = __m256;
 const { FULL_SOIL } = __m100;
 function newGolemShop(seed, opts = {}) {
 const st = GameState.create(seed, { ...opts, workshop: true });
@@ -73150,7 +73249,7 @@ return t.encode();
 return { newGolemShop, isGolemShop, asGolemShop, adoptGolemSaves, newGolemShowcase, golemSandbox, filledTank };
 })();
 // src/ui/menu.js
-const __m292 = (() => {
+const __m294 = (() => {
 const { h, btn } = __m79;
 const { Renderer } = __m145;
 const { Simulation } = __m105;
@@ -73285,12 +73384,12 @@ const { DIFFICULTIES, difficultyId } = __m87;
 const { GameState } = __m89;
 const { loadGame, saveGame, hasSave, deleteSave, loadJSON, saveJSON, removeKey: deleteKey, KEYS, storageAvailable } = __m137;
 const { LabScreen } = __m138;
-const { newGolemShop, newGolemShowcase, asGolemShop, adoptGolemSaves, golemSandbox } = __m290;
-const { MenuScreen } = __m292;
+const { newGolemShop, newGolemShowcase, asGolemShop, adoptGolemSaves, golemSandbox } = __m292;
+const { MenuScreen } = __m294;
 const { openSettings, openHelp, showGameOver } = __m181;
 const { Rng } = __m3;
 const { prepareSandbox } = __m179;
-const { unlockShowcaseConvergences } = __m291;
+const { unlockShowcaseConvergences } = __m293;
 const { prepareLesson, completeLesson, trainingOf, LESSON_SEED, LESSON_BY_ID, nextLesson, lessonStatus } = __m187;
 const { preloadBackdrops } = __m161;
 const { readMirror, saveProgress, saveShop } = __m139;
@@ -73576,7 +73675,7 @@ openHelp();
 return { App, icon };
 })();
 // src/ui/font-snap.js
-const __m293 = (() => {
+const __m295 = (() => {
 const FONT_SIZES = { '--fs': 15, '--fs-s': 15, '--fs-t': 10, '--fs-h': 20, '--fs-xl': 30 };
 function snappedSize(css, dpr) {
 if (!(dpr > 0)) return css;
@@ -73603,7 +73702,7 @@ const __m0 = (() => {
 const { App } = __m1;
 const { installLanguage, languageOf } = __m182;
 const { loadJSON, KEYS } = __m137;
-const { installFontSnap } = __m293;
+const { installFontSnap } = __m295;
 const { installFitLabels } = __m83;
 const { loadTownsfolk } = __m158;
 installFontSnap();
