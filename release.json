@@ -1,0 +1,9 @@
+{
+  "version": "3.0.0",
+  "commit": "fea98b9e4f1c6ed3cb992604c7fd67787da5dab4",
+  "branch": "claude/cool-fermat-y8j4vo",
+  "message": "Publish game builds from the development branch too; Settings shows the release being played",
+  "date": "2026-12-15T12:49:12Z",
+  "number": 591,
+  "build": "3.0.0-e0db83b08b"
+}

@@ -38903,6 +38903,10 @@ const CATALOG = {
 "The app checks GitHub every time it opens.": "L’app controlla GitHub a ogni apertura.",
 "Updates are fetched when the game is reloaded.": "Gli aggiornamenti si scaricano quando il gioco viene ricaricato.",
 "Couldn’t check for updates: are you online?": "Impossibile cercare aggiornamenti: sei online?",
+"Version": "Versione",
+"Released": "Pubblicata",
+"Changes": "Modifiche",
+"Development copy": "Copia di sviluppo",
 "Dew": "Rugiada",
 "Spring Water": "Acqua di Fonte",
 "Rainwater": "Acqua Piovana",
@@ -44207,7 +44211,14 @@ say('A new version is ready.', true);
 say('Couldn’t check for updates: are you online?');
 }
 }
-return { inApp, checkForUpdates };
+async function releaseInfo() {
+let info = null;
+try { const r = await fetch('release.json', { cache: 'no-store' }); if (r.ok) info = await r.json(); } catch { /* not built (dev) */ }
+const app = /** @type {any} */ (window).AlchemistApp;
+if (app && app.appInfo) { try { info = { ...(info || {}), app: JSON.parse(app.appInfo()) }; } catch { /* an older app */ } }
+return info;
+}
+return { inApp, checkForUpdates, releaseInfo };
 })();
 // src/rendering/animal-sprites.js
 const __m192 = (() => {
@@ -45183,7 +45194,7 @@ const { describeColor, rgbToHex } = __m5;
 const { SIM } = __m61;
 const { exportSave, parseImport, saveGame, KEYS } = __m137;
 const { audio } = __m82;
-const { checkForUpdates, inApp } = __m190;
+const { checkForUpdates, inApp, releaseInfo } = __m190;
 const { isMagical } = __m21;
 const { causeWord } = __m68;
 const { rarityTag } = __m191;
@@ -46142,7 +46153,20 @@ if (text !== 'Checking for updates…' && text !== 'Downloading the new version�
 });
 if (inApp()) setTimeout(() => { check.disabled = false; }, 4000);
 }, { icon: 'gear', act: 'check-updates' });
-return h('div', { class: 'card parch' }, h('h3', { text: 'Updates' }), h('div', { class: 'row', style: { flexWrap: 'wrap' } }, check), status);
+const facts = h('dl', { class: 'release-info small', 'data-role': 'release-info' }, h('dt', { text: 'Version' }), h('dd', { text: '…' }));
+releaseInfo().then((r) => {
+const rows = [];
+const when = r?.date ? new Date(r.date) : null;
+if (r?.version) rows.push(['Version', r.number ? `${r.version} · release ${r.number}` : r.version]);
+if (when && !isNaN(+when)) rows.push(['Released', when.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })]);
+if (r?.message) rows.push(['Changes', r.message]);
+if (r?.commit) rows.push(['Commit', r.commit.slice(0, 7) + (r.branch ? ` · ${r.branch}` : '')]);
+if (r?.build) rows.push(['Build', r.build]);
+if (r?.app) rows.push(['App', `${r.app.app} (${r.app.code})`]);
+if (!rows.length) rows.push(['Version', 'Development copy']);
+facts.replaceChildren(...rows.flatMap(([k, v]) => [h('dt', { text: k }), h('dd', { text: v })]));
+});
+return h('div', { class: 'card parch' }, h('h3', { text: 'Updates' }), facts, h('div', { class: 'row', style: { flexWrap: 'wrap' } }, check), status);
 };
 modal({
 title: 'Settings',
